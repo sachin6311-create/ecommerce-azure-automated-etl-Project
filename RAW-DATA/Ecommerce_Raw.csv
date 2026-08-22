@@ -1,0 +1,847 @@
+TransactionID,TransactionDate,CustomerName,CustomerEmail,City,State,ProductCategory,PaymentMode,Quantity,UnitPrice,DiscountPercent,TransactionAmount,OrderStatus
+TXN100001,16-10-2025,Dhanuk Deshpande,gchaudhary@basu.org,Pune,Mh,Electronics,UPI,1.0,30000.0,0.0,4405.0,Completed
+TXN100002,01-06-2025,Hiran Korpal,indranslal@hotmail.com,Bangalore,Ts,Apparel,CARD,4.0,30000.0,0.0,3562.0,Cancelled
+TXN100003,08-06-2024,Anya Wadhwa,aarush48@gmail.com,Pune,Mh,Apparel,UPI,3.0,30000.0,20.0,455.0,Completed
+TXN100004,22-01-2025,Aaryahi Lata,ghalder@gmail.com,Bangalore, Ts ,Home,CARD,1.0,3503.0,10.0,10958.0,Returned
+TXN100005,11-10-2024,Hridaan Hora,dubeyrenee@anand-shan.com,Pune,Dl, Home ,CARD,3.0,46494.0,20.0,83727.0,
+TXN100006,18-04-2025,SHAYAK CHAD,lakshay54@kamdar.com,Bangalore,Ts,Electronics,COD,1.0,15510.0,10.0,53081.0,Completed
+TXN100007,03-08-2025,Samaira Krishnan,vartyaniruddh@chopra-sha.com,bangalore,Ka,Apparel,NETBANKING,2.0,17859.0,5.0,,Returned
+TXN100008,20-08-2025,Madhup Bose,jayant26@tata-vaidya.com,Pune,Ts,Apparel,UPI,1.0,56933.0,5.0,1410.0,Completed
+TXN100009,29-01-2025,Rohan Borra,ygill@ram.com,Delhi,Dl,Electronics,UPI,0.0,30000.0,12.0,1013.0,Returned
+TXN100010,10-06-2024,Piya Sidhu,umangsandhu@raju-varghese.com,Bangalore,Dl,Electronics,UPI,3.0,55659.0,5.0,49509.0,Cancelled
+TXN100012,06-11-2025,Vidur Tak,cshankar@yogi.com,Pune, Ts ,Apparel,CARD,1.0,49997.0,12.0,3368.0,Returned
+ TXN100013 ,13-06-2025,Urvi Sodhi,lavanya36@gour-kapadia.com,Pune,Dl,Electronics,CARD,1.0,14932.0,0.0,83219.0,Completed
+TXN100015,09-04-2024,Aayush Amble,daminithakkar@yahoo.com,Mumbai,Ka,Electronics,UPI,1.0,30000.0,0.0,33091.0,Returned
+TXN100016,23-05-2024,Pihu Guha,wviswanathan@majumdar.com,Pune,Mh,Apparel,UPI,1.0,43238.0,0.0,1462.0,Returned
+ TXN100017 , 07-05-2025 ,Yakshit Sanghvi,badal62@kashyap-brar.com,Pune,Mh,Apparel,UPI,4.0,30000.0,10.0,4652.0,Completed
+TXN100018,13-07-2024,Myra Dewan,cbava@hotmail.com,Delhi,Ts,Electronics,COD,1.0,30000.0,20.0,70115.0,Completed
+TXN100020,28-07-2024,Vivaan Devan,,Pune,Ka,Electronics,COD,4.0,21220.0,0.0,60568.0,Completed
+TXN100021,04-07-2025,Advika Bumb,halderhiran@gmail.com,Pune,Mh,Electronics,COD,3.0,30000.0,20.0,40151.0,Cancelled
+TXN100022,10-11-2025,Adira Kaul,urvi12@chaudhry.com,Pune,Mh,Electronics,CARD,3.0,18965.0,12.0,1767.0,Returned
+TXN100023,,Dhanush Sule,mallickyashvi@gmail.com,Pune,Ka,Home,UPI,1.0,22359.0,12.0,1423.0,Returned
+TXN100025,10-02-2024,Rati Dalal,vartyadah@raman.org,Pune,Mh,Home,NETBANKING,1.0,49617.0,5.0,1550.0,Completed
+TXN100026,02-07-2024,Piya Dora,shlok78@kaur-dugal.com,Mumbai,Mh,Home,CARD,1.0,25570.0,15.0,1734.0,Cancelled
+TXN100027,08-11-2024,Aradhya Kaul,sharaflakshay@hotmail.com,Pune,Mh,Electronics,NETBANKING,3.0,18758.0,10.0,4273.0,Cancelled
+TXN100028,29-01-2024,Jivin Boase,daliakiara@apte.net,Pune,Ts,Home,UPI,1.0,30000.0,10.0,41614.0,Returned
+TXN100030,13-11-2025,Gokul Shenoy,prisha79@bail-ramachandran.com,Pune,Ts,Electronics,CARD,4.0,30000.0,12.0,4762.0,Returned
+,15-07-2025,Ivan Ratta,ehsaanchaudry@agate-rege.org,Pune,Ka,Home,NETBANKING,4.0,29477.0,20.0,62521.0,Cancelled
+TXN100032,11-06-2025,Aradhya Chopra,rajagopalanabram@roy-baria.biz,Pune,MH,Home,CARD,2.0,10156.0,0.0,32592.0,
+TXN100033,28-02-2025,Pihu Wable,saira05@gmail.com,Bangalore,Ka,Apparel,NETBANKING,2.0,10171.0,0.0,56224.0,Returned
+TXN100034,21-02-2024,Manjari Subramanian,qwali@guha.com,Pune,Ka,Electronics,NETBANKING,1.0,30000.0,15.0,4235.0,Returned
+TXN100035,11-06-2024,Umang Samra,fluthra@kashyap-jaggi.com,Pune,Mh,Home,NETBANKING,2.0,30000.0,0.0,2020.0,Cancelled
+TXN100037,04-03-2024,Indrans Swamy,drama@chowdhury.com,Hyderabad,Ts,Electronics,NETBANKING,4.0,30000.0,10.0,51616.0,Returned
+TXN100038,12-08-2024,Shalv Chatterjee,baliela@manda.net,Mumbai,Dl,Apparel,CARD,4.0,8864.0,15.0,78080.0,Completed
+TXN100039,20-10-2025,Mahika Bansal,wallaanvi@yahoo.com,Pune,Mh,Home,NETBANKING,3.0,30000.0,10.0,3205.0,Returned
+TXN100040,15-09-2024,Gatik Kapoor,jhanvivarghese@yahoo.com,Bangalore,Ts,Electronics,COD,2.0,43107.0,12.0,5776.0,Completed
+TXN100041,21-01-2024,Zeeshan Sami,jboase@hotmail.com,,Mh,Electronics,NETBANKING,3.0,30000.0,0.0,79915.0,Cancelled
+TXN100042,20-04-2024,nirvi dasgupta,pbali@thaker-baral.org,Delhi,Ka,Apparel,CARD,1.0,39303.0,0.0,40029.0,Cancelled
+TXN100043,29-06-2025,Ishita Gopal,xmagar@gmail.com,Delhi,Dl,Electronics,NETBANKING,4.0,30000.0,10.0,83807.0,Returned
+TXN100044,29-06-2024,Neelofar Boase,balanmishti@barad-majumdar.com,Pune,Ts,Apparel,,4.0,30000.0,10.0,-809.0,Returned
+TXN100045,06-09-2024,Ryan Kashyap,kapadiaurvi@gmail.com,Bangalore,Ka,Home,UPI,4.0,30000.0,5.0,1837.0,Cancelled
+TXN100046,14-12-2024,Damini Suri,bassibhavin@hotmail.com,Pune,Ts,Electronics,CARD,1.0,30000.0,15.0,2068.0,Returned
+TXN100048,26-12-2024,Anay Chowdhury,nkrish@thakkar-sahota.org,PUNE,Mh,Electronics,CARD,3.0,8335.0,5.0,4066.0,Cancelled
+TXN100049,12-04-2024, Aradhya Swamy ,raunakcheema@hotmail.com,Pune,Mh,Home,UPI,1.0,30000.0,0.0,4633.0,Completed
+TXN100050,15-10-2025,Saanvi Banik,kimayavarghese@yahoo.com,Hyderabad,Mh,HOME,NETBANKING,4.0,30000.0,5.0,2168.0,Completed
+TXN100052,19-06-2025,Sumer Kuruvilla,urajan@bhat.org,Pune,Ts,Apparel,COD,1.0,41199.0,20.0,13506.0,Cancelled
+TXN100053,07-11-2025,Seher Kuruvilla,vkhosla@chaudhary-tank.org,Delhi,Mh,Electronics,UPI,4.0,30000.0,10.0,1996.0,Cancelled
+TXN100055,02-03-2024,Divit Mahajan,jayaramanabram@amble.net,Bangalore,Ts,Home,NETBANKING,1.0,30000.0,12.0,2330.0,Returned
+TXN100056,23-03-2024,Vivaan Kothari,glalla@solanki-sarraf.biz,Bangalore,Dl,Home,UPI,1.0,15502.0,12.0,35825.0,Completed
+TXN100057,04-26-2025,Nitya Hora,vivaan00@yahoo.com,Pune,Mh,apparel,NETBANKING,1.0,30000.0,15.0,44187.0,Completed
+TXN100058,03-12-2024,Pari Balasubramanian,ratithaker@hotmail.com,Bangalore,Ka,Electronics,NETBANKING,1.0,30000.0,10.0,15694.0,Returned
+TXN100059,27-02-2025,Aaryahi Kaur,jramanathan@hotmail.com,Delhi,Ka,Apparel,UPI,2.0,18001.0,10.0,57924.0,Completed
+TXN100060,07-10-2025,Lakshit Bhavsar,gjha@gmail.com,Pune,Dl,Electronics,NETBANKING,1.0,15225.0,15.0,1361.0,Cancelled
+TXN100061,05-06-2025,Mahika Dasgupta,alisha36@hotmail.com,Mumbai,Ka,Electronics,NETBANKING,1.0,30000.0,5.0,79061.0,Completed
+TXN100062,09-10-2024,Kashvi Acharya,krishmyra@gmail.com,Pune,Ts,Home,UPI,3.0,,20.0,76511.0,Returned
+TXN100063,05-07-2025,Saira Jayaraman,prau@madan.com,Hyderabad,Ts,Apparel,NETBANKING,3.0,57490.0,12.0,4784.0,Completed
+TXN100065,12-04-2024,Shray Subramaniam,jwason@hotmail.com,Bangalore,Mh,Apparel,CARD,1.0,30000.0,10.0,82191.0,Cancelled
+TXN100066,21-11-2025,Hiran Din,ghoshritvik@hotmail.com,Pune,Ka,Electronics,UPI,2.0,30000.0,5.0,12346.0,Completed
+TXN100067,30-03-2025,Tushar Gala,hiranray@shah.com,Pune,Mh,Home,UPI,3.0,,15.0,2100.0,
+TXN100068,23-06-2024,Tushar Malhotra,bhavsarsamarth@hotmail.com,Mumbai,Ts,Electronics,NETBANKING,1.0,9879.0,15.0,2180.0,Cancelled
+TXN100070,22-07-2024,Neelofar Dua,bijuvyas@gmail.com,Pune,Mh,Apparel,COD,1.0,30000.0,0.0,3342.0,Completed
+TXN100071,02-08-2025,Biju Balasubramanian,cherianheer@gmail.com,Pune,Ts,Apparel,COD,2.0,30000.0,5.0,1657.0,Completed
+TXN100072,05-10-2025,Indrajit Basu,wadhwaanvi@yahoo.com,Pune,Dl,Apparel,UPI,1.0,24411.0,0.0,2776.0,Completed
+TXN100073,24-07-2024,Rania Singh,rdani@thaman.com,Pune,Ts,Home,CARD,3.0,30000.0,10.0,1043.0,Completed
+TXN100074,24-05-2024,Aarna Dayal,hsheth@sehgal.com,Bangalore,Ka,Home,UPI,4.0,30000.0,20.0,3825.0,Cancelled
+TXN100075,21-08-2025,Shaan Chhabra,vroy@hotmail.com,Pune,Mh,Electronics,NETBANKING,1.0,30000.0,,617.0,Cancelled
+TXN100076,26-10-2025,Samar Upadhyay,tushar54@bumb.info,Pune,Dl,Apparel,UPI,1.0,15887.0,15.0,3139.0,Completed
+,28-02-2025,Hrishita Shan,ydhar@bakshi.com,Delhi,Ka,Home,UPI,3.0,30000.0,15.0,31447.0,Cancelled
+TXN100078,11-07-2025,Adira Kala,bedwin@tak-sagar.net,Pune,Ka,Home,CARD,1.0,30000.0,-0.0,87370.0,Completed
+TXN100079,07-12-2024,Indrajit Dugal,ramakrishnanfaiyaz@arora.biz,Delhi,Mh,Electronics,CARD,1.0,14652.0,10.0,19840.0,Cancelled
+TXN100080,28-05-2024,Ishita Zachariah,ssamra@yahoo.com,Hyderabad,,Electronics,UPI,2.0,30000.0,5.0,77682.0,Completed
+TXN100081,28-09-2024,Indrans Ray,dorayashvi@chandran.com,Delhi,Mh,Electronics,NETBANKING,4.0,30000.0,20.0,993.0,Completed
+TXN100083,16-03-2024,Eva Varty,rati93@shanker-sama.com,Pune,Mh,Electronics,COD,1.0,30000.0,15.0,4446.0,Returned
+TXN100085,07-04-2024,Lakshit Joshi,yasmin71@hayer-acharya.net,Pune,Dl,Electronics,NETBANKING,,6478.0,0.0,891.0,Completed
+TXN100086,23-07-2025,,chaudharydivyansh@yahoo.com,Delhi,Dl,Electronics,NETBANKING,3.0,30000.0,12.0,2456.0,Cancelled
+TXN100087,16-04-2024,Pari Bobal,hchaudhuri@gmail.com,Bangalore,Ka,Electronics,UPI,,30000.0,0.0,37012.0,Returned
+TXN100088,28-07-2025,Sahil Rajan,aniruddh32@gmail.com,Delhi,Ts,Electronics,COD,1.0,30000.0,12.0,2883.0,Completed
+,04-07-2024,Neelofar Thaman,jivikavarma@gmail.com,Mumbai,Mh,Electronics,UPI,1.0,,15.0,3816.0,Completed
+TXN100090,13-01-2025,Navya Ram,drishya20@yahoo.com,Delhi,Ts,Electronics,UPI,2.0,10816.0,12.0,2329.0,Returned
+TXN100091,12-05-2025,Farhan Mani,aradhyabasu@mand.com,pune,Ts,Electronics,COD,4.0,30000.0,12.0,4958.0,Cancelled
+TXN100092,16-02-2024,Ahana  Upadhyay,haridarshit@khatri.com,Pune,Mh,Electronics,COD,,50789.0,10.0,38438.0,
+TXN100093,24-05-2025,Yuvraj  Subramanian,,Mumbai,TS,Electronics,COD,1.0,26522.0,15.0,2956.0,Cancelled
+TXN100094,12-08-2025,Anaya Sahota,vivaanhari@gmail.com,Bangalore,Ka,Home,UPI,4.0,30000.0,5.0,3869.0,Completed
+TXN100095,23-03-2025,Taimur Sangha,ydivan@thakur.com,Delhi,Ka,Electronics,NETBANKING,3.0,30000.0,5.0,44155.0,Completed
+TXN100096,27-06-2025,Shaan Ray,lchadha@borde.com,Pune,Dl,Electronics,CARD,1.0,30000.0,5.0,23240.0,Completed
+TXN100097,05-10-2025,Aarna Upadhyay,faiyaz15@hotmail.com,Hyderabad,Ts,Apparel,COD,3.0,30000.0,0.0,3722.0,Cancelled
+TXN100098,28-08-2025,Jayant Acharya,mdubey@yahoo.com,Pune,Ka,Apparel,UPI,1.0,30000.0,0.0,839.0,Returned
+TXN100099,17-08-2025,Bhavin Agrawal,cshah@bal.com,Pune,Ka,Electronics,COD,1.0,31670.0,0.0,947.0,Completed
+TXN100101,08-03-2024,Yuvaan Sankar,xgrewal@gera-kadakia.net,,Dl,Home,CARD,3.0,5841.0,10.0,41162.0,Completed
+TXN100102,13-11-2024,Neysa Batra,tushar83@yahoo.com,Pune,Mh,Electronics,NETBANKING,1.0,24212.0,10.0,40983.0,Cancelled
+TXN100103,,Kiaan Keer,ramakrishnanmanjari@shetty.info,Pune,Mh,Home,UPI,1.0,51020.0,12.0,1173.0,Completed
+TXN100104, 15-06-2024 ,Prerak Lal,uram@hotmail.com,Delhi,Mh,,UPI,4.0,24374.0,15.0,2434.0,Completed
+TXN100105,30-06-2025,Biju Deshpande,kartik51@gmail.com,Hyderabad,Ka,Electronics,COD,1.0,30000.0,10.0,4219.0,Completed
+TXN100106,23-07-2024,Mahika Bali,wwalla@dhaliwal.com,Pune,Mh,Apparel,COD,1.0,7223.0,10.0,1413.0,Returned
+TXN100107,09-06-2025,Ishaan Ramachandran,jiyakumer@keer.com,Pune,Ka,Home,UPI,4.0,30000.0,20.0,2031.0,Completed
+TXN100108,18-01-2025,Faiyaz Dash,vardaniyavenkataraman@wason.org,Pune,Dl,Electronics,CARD,1.0,30000.0,12.0,3942.0,Completed
+TXN100110,05-03-2024,Mishti Acharya,banerjeemohanlal@yahoo.com,Delhi,Ts,Electronics,CARD,2.0,30000.0,0.0,81084.0,Returned
+TXN100112, 19-12-2024 ,Anahi Viswanathan,anandjayan@yahoo.com,Pune,Ts,Home,CARD,1.0,30000.0,12.0,3906.0,Completed
+TXN100113,18-05-2024,Urvi Andra,rkale@yohannan.com,Mumbai,Mh,Home,CARD,1.0,52346.0,0.0,2640.0,Returned
+TXN100115,10-07-2024,Madhup Chakraborty,jramesh@yahoo.com,Hyderabad,TS,Home,UPI,4.0,30000.0,20.0,4568.0,Cancelled
+TXN100116,15-04-2024,,banerjeejayant@gmail.com,Pune,Ka,,CARD,4.0,30000.0,0.0,3663.0,Completed
+TXN100117, 17-03-2024 ,Devansh Chada,aarav33@gmail.com,Delhi,Mh,Electronics,CARD,1.0,30000.0,0.0,17045.0,Cancelled
+txn100118,05-01-2025,Shamik Gola,wvaidya@chaudhari.com,Delhi,MH,APPAREL,COD,3.0,29594.0,20.0,4437.0,Returned
+TXN100119,17-11-2024,Eshani Ravel,deyivan@yahoo.com,Pune,MH,Electronics,NETBANKING,1.0,25861.0,10.0,34616.0,Cancelled
+TXN100120,11-12-2025,Vritika Choudhury,ishita32@sankaran.com,Pune,Mh,Electronics,NETBANKING,2.0,30000.0,0.0,2718.0,
+TXN100121,17-07-2025,Adira Kannan,shetharnav@hotmail.com,Hyderabad,Mh,Electronics,COD,1.0,15195.0,5.0,2039.0,Completed
+TXN100122,,Hunar Borde,veerchakrabarti@hotmail.com,Hyderabad,Ts,Electronics,UPI,1.0,30000.0,12.0,4406.0,Returned
+TXN100123,11-08-2025,Damini Doshi,,Bangalore,Mh,Apparel,NETBANKING,1.0,23078.0,20.0,84359.0,Completed
+TXN100124,19-03-2025,Romil Bose,evasharaf@varghese.com,HYDERABAD,Mh,Electronics,COD,2.0,30000.0,12.0,2934.0, Completed 
+TXN100125,13-09-2024,Nehmat Dugar,skarpe@vala.net,Pune,Mh,Home,UPI,1.0,42507.0,20.0,76606.0,Cancelled
+txn100127,09-05-2025,Darshit Jain,dubedhanush@gmail.com,Mumbai,Dl,Apparel,UPI,1.0,30000.0,,63971.0,Cancelled
+TXN100128,13-09-2025,Miraya Chokshi,kabir83@bora.com,Pune,Dl,Apparel,CARD,3.0,34249.0,10.0,32185.0,Cancelled
+TXN100130,11-06-2025,Reyansh Saran,riya78@gmail.com,Mumbai,Mh,Electronics,NETBANKING,1.0,30465.0,5.0,76960.0,Completed
+TXN100131,15-10-2024,Aniruddh Sarna,bhaktarenee@yahoo.com,Bangalore,Ka,Home,UPI,1.0,28741.0,10.0,3403.0,Completed
+TXN100132,14-02-2025,Tiya Bahri,sjani@sathe-sangha.com,Pune,Ts,Home,UPI,4.0,30000.0,20.0,37163.0,Completed
+TXN100133,07-02-2025,Ojas Kade,kartiklad@hotmail.com,Delhi,Dl,Electronics,CARD,1.0,30000.0,20.0,5776.0,Completed
+TXN100134,31-12-2025,Keya Chandran,rohansule@dhingra.biz,Mumbai,Mh,Electronics,COD,1.0,21375.0,15.0,2551.0,Returned
+TXN100135,26-12-2025,Hansh Datta,shamiksaini@yahoo.com,Pune,Dl,Home,UPI,4.0,30000.0,12.0,,Cancelled
+TXN100136,02-11-2025,Armaan Basak,amira73@varty.com,delhi,Mh,Electronics,NETBANKING,2.0,30000.0,5.0,89724.0,Completed
+ TXN100138 ,09-11-2025,Amira Virk,vardaniyadeo@hotmail.com,Pune,Ka,Home,COD,3.0,30000.0,5.0,2385.0,Completed
+TXN100139,31-10-2024,Mishti Boase,rania97@mangal-buch.info,Bangalore,Ka,Home,netbanking,3.0,30000.0,10.0,4797.0,Returned
+TXN100140,19-12-2024,Tarini Krishnamurthy,azadchaudry@hotmail.com,,Mh,Home,UPI,3.0,30000.0,12.0,63293.0,Cancelled
+TXN100141,29-07-2025,Riya Dâ€™Alia,piyachoudhry@gmail.com,Delhi,Ts,Electronics,CARD,1.0,44398.0,12.0,31018.0,Returned
+TXN100143,19-10-2024,Indrajit Chandra,wkeer@shere.com,Pune,Ts,Electronics,UPI,2.0,27886.0,0.0,52534.0,Cancelled
+TXN100145,25-04-2024,Manikya Dhar,advika67@hotmail.com,Bangalore,Dl,Electronics,UPI,3.0,30000.0,20.0,88895.0,Returned
+TXN100147,30-09-2024,Pihu Doctor,emir67@chad-chakrabarti.com,Bangalore,Ts,Electronics,cod,3.0,45901.0,0.0,1068.0,Cancelled
+TXN100148,12-06-2024,Vihaan Sundaram,mohanlalchakraborty@yahoo.com,Bangalore,Dl,Electronics,COD,3.0,40780.0,5.0,18007.0,Returned
+TXN100149,12-09-2025,Lavanya Ramachandran,stuvan76@yahoo.com,Mumbai,Ts,Electronics,CARD,1.0,57721.0,20.0,4426.0,Completed
+TXN100150,31-07-2025,Piya Bhalla,rohanahluwalia@hotmail.com,Delhi,Mh,Electronics,,3.0,30000.0,0.0,1782.0,Completed
+TXN100152,04-01-2024,Zara Lal,raghavsachdeva@gmail.com,Pune,Ka,home,UPI,1.0,4448.0,15.0,2451.0,Completed
+TXN100153,18-05-2024,Ira Basak,madhupmannan@gmail.com,Bangalore,Ka,Home,NETBANKING,4.0,30000.0,15.0,11018.0,Cancelled
+TXN100154,01-05-2024,Ayesha Dugar,qshukla@sinha.com,Delhi,Mh,Electronics,UPI,1.0,30000.0,12.0,3574.0,Completed
+TXN100155,10-09-2024,Seher Chadha,divit40@yahoo.com,Pune,Mh,Electronics,NETBANKING,1.0,50704.0,5.0,27511.0,Completed
+TXN100156,02-04-2025,Hazel Dass,pkohli@gmail.com,Pune,Mh,Electronics,netbanking,4.0,15857.0,0.0,4227.0,Completed
+TXN100157,12-08-2025,Trisha Varghese,shakrish@bhatnagar.com,Bangalore,Dl,Electronics,COD,2.0,43767.0,15.0,39887.0,Completed
+TXN100158,03-10-2025,Nayantara Kapadia,jchhabra@bora.org,Pune,,Apparel,COD,4.0,27255.0,10.0,1606.0,Completed
+TXN100159,18-08-2024,Ivan Chandran,okant@gaba.com,Hyderabad,Ka,Electronics,NETBANKING,4.0,37022.0,15.0,32331.0,Cancelled
+TXN100160,24-10-2025,Charvi Kunda,cbarad@hotmail.com,Pune,Mh,Electronics,UPI,3.0,25218.0,0.0,25162.0,Returned
+TXN100161,01-08-2024,,biswassuhana@gmail.com,Pune,Mh,Electronics,,4.0,16398.0,15.0,4622.0,Cancelled
+TXN100162,24-01-2025,Anahi Sarkar,vrandhawa@bail.com, Pune ,Dl,Home,NETBANKING,4.0,,10.0,3136.0,Returned
+TXN100163,16-02-2024,Lakshit Kunda,divijjaggi@thaker.com,Pune,Mh,Home,NETBANKING,3.0,10488.0,10.0,30649.0,Returned
+TXN100164,,Jivika Gole,emir12@hotmail.com,Pune,Ka,Apparel,NETBANKING,2.0,30000.0,5.0,4577.0,Completed
+TXN100165,09-07-2025,Manikya Ramachandran,tarinichopra@gmail.com,delhi,Mh,Electronics,UPI,1.0,27526.0,12.0,30834.0,Completed
+TXN100166,11-08-2024,Khushi Das,samihaanand@yahoo.com,Delhi,Ts,Apparel,NETBANKING,1.0,30000.0,0.0,4436.0,Cancelled
+TXN100167,18-01-2024,Ishaan Chatterjee,kauladvik@gmail.com,,Mh,Electronics,UPI,1.0,10258.0,5.0,4412.0,Cancelled
+txn100169,23-01-2025,Nitya Bose,saanvideshpande@borde.info,Bangalore,Mh,Electronics,UPI,4.0,30000.0,12.0,43920.0,Completed
+TXN100170,23-08-2024,Dharmajan Ram,nakulsathe@soman.com,Delhi,Ka,Home,UPI,1.0,30000.0,20.0,74360.0,Cancelled
+TXN100171,17-01-2024,Romil Gupta,fsetty@gmail.com,,Ka,Electronics,COD,2.0,37459.0,20.0,4528.0,Returned
+TXN100172,23-05-2024,Ryan Saxena,jiya39@ratta.info,Pune,Ts,Home,UPI,1.0,29145.0,0.0,4979.0,Cancelled
+TXN100173,31-01-2024,Aniruddh Edwin,,Mumbai,Ka,Electronics,COD,1.0,30000.0,5.0,4899.0,Completed
+TXN100174,25-09-2025,Tejas Dhawan,ntalwar@srinivasan.net,,Mh,Home,CARD,4.0,47140.0,12.0,2694.0,Completed
+TXN100176,27-01-2024,Vivaan Sodhi,gkar@hotmail.com,Delhi,Ts,Home,,1.0,30000.0,15.0,11601.0,Completed
+TXN100177,02-12-2025,tanya dubey, zaina77@gmail.com ,Pune,Dl,Apparel,CARD,1.0,30000.0,10.0,2555.0,Completed
+TXN100178,04-01-2025,Samiha Dutt,hansh23@bora.org,Bangalore,Ka,Electronics,NETBANKING,1.0,30000.0,0.0,2821.0,Cancelled
+TXN100179,26-03-2025,Rohan Buch,malhotradivit@kade.info,Hyderabad,Ts,Electronics,COD,3.0,40032.0,15.0,1555.0,Cancelled
+TXN100180,25-10-2024,Samarth Rajagopalan,tandonrhea@dugar.com,Delhi,Mh,Home,NETBANKING,3.0,30000.0,10.0,15427.0,Completed
+TXN100182,04-09-2024,Anya Handa,anahi66@hotmail.com,Mumbai,Ka,Electronics,NETBANKING,1.0,30000.0,20.0,66902.0,Cancelled
+TXN100183,19-12-2025,Badal Batra,orana@yahoo.com,,Mh,Electronics,CARD,3.0,11401.0,20.0,3373.0,Returned
+TXN100185,26-01-2024,Anya Chanda,kalahiran@gmail.com,Pune,Mh,Electronics,COD,3.0,30000.0,5.0,4056.0,Returned
+TXN100186,09-04-2024,Shaan Chand,chhabraaarna@gmail.com,Pune,Mh,Home,UPI,1.0,30000.0,,14834.0,Completed
+TXN100187,19-07-2025,Rasha Sharaf,saanvi91@sachdev.com,Mumbai,Mh,Apparel,CARD,2.0,30000.0,15.0,1716.0,Returned
+TXN100189,03-09-2025,Urvi Sampath,tusharkarnik@yahoo.com,Pune,Dl,Home,NETBANKING,1.0,30000.0,20.0,77854.0,Cancelled
+TXN100191,16-05-2025,Abram Dewan,yashvisem@yahoo.com,Hyderabad,Ka,Electronics,COD,1.0,32259.0,5.0,-4700.0,returned
+TXN100192,02-12-2025,Sara Dâ€™Alia,himmatsandal@hotmail.com,Mumbai,Ka,Electronics,UPI,1.0,2522.0,10.0,4785.0,Cancelled
+TXN100193,21-06-2024,Hansh Badal,urvi84@warrior.info,Hyderabad,Ka,Electronics,UPI,3.0,30000.0,20.0,0.0,Returned
+TXN100194,14-04-2024,Indrajit Gola,anahidhar@hotmail.com,Pune,Dl,Electronics,NETBANKING,3.0,23344.0,15.0,15886.0,Cancelled
+TXN100195,28-12-2025,Zeeshan Sethi,sagardivit@yahoo.com,Delhi,Mh,Electronics,CARD,1.0,30000.0,20.0,37342.0,Cancelled
+TXN100196,21-12-2025,Taran Choudhury,srivastavasamiha@chaudry.org,Hyderabad,Ts,Electronics,CARD,4.0,30000.0,12.0,17131.0,Completed
+TXN100197,29-12-2025,Vedika Chaudry,tataanaya@gmail.com,Hyderabad,Ka,Apparel,CARD,1.0,30000.0,12.0,,Completed
+ TXN100198 ,10-10-2025,Dhanush Maharaj,,Mumbai,Ts,Home,COD,,0.0,20.0,863.0,Cancelled
+TXN100199,05-03-2024,Shayak Halder,aradhyadayal@yohannan-batra.org,Mumbai,Mh,Apparel,COD,3.0,30000.0,10.0,72237.0,Returned
+TXN100200,17-12-2024,Abram Mani,charvi24@hotmail.com,Pune,Mh,Apparel,UPI,1.0,56707.0,15.0,105.0,Completed
+TXN100201,06-12-2025,Saksham Swamy,ochand@kala.com,Pune,Mh,Home,UPI,3.0,16909.0,10.0,87598.0,Returned
+TXN100202,02-10-2025,Anika Ratta,elakshiapte@chandra.net,Pune,Ka,Electronics,UPI,1.0,30000.0,0.0,17893.0,Returned
+TXN100204,02-11-2024,Zara Kanda,wbala@gmail.com,Hyderabad,Mh,Electronics,UPI,1.0,37415.0,20.0,1444.0,Cancelled
+TXN100205,06-08-2024,Ahana  Kumer,krish60@gmail.com,Mumbai,Ts,Apparel,CARD,1.0,59259.0,5.0,4929.0,Cancelled
+TXN100206,15-03-2025,Pari Gara,sumer18@goda.com,Pune,Mh,Electronics,COD,1.0,30000.0,5.0,68362.0,Returned
+TXN100207,29-10-2024,Samarth Ramakrishnan,amblejayesh@yahoo.com,Hyderabad,Mh,Apparel,NETBANKING,1.0,30000.0,12.0,78347.0,Cancelled
+TXN100208,20-11-2024,Reyansh Bora,kiaanbains@bhargava-cherian.org,Delhi,Ka,Home,CARD,4.0,50986.0,0.0,77486.0,Cancelled
+TXN100210,26-03-2024,Damini Dhaliwal,oraman@wable.biz,Pune,Mh,Home,NETBANKING,1.0,42069.0,10.0,57842.0,Completed
+TXN100212,21-12-2024,Uthkarsh Dass,akarshhegde@som-raju.org,Bangalore,Dl,Electronics,COD,2.0,30000.0,12.0,340.0,Returned
+TXN100213,05-10-2024,Alia Sheth,shahrasha@chander-bahl.info,Delhi,Mh,Apparel,NETBANKING,1.0,24101.0,15.0,1467.0,Completed
+TXN100214,18-09-2024,Seher Andra,wyadav@ravel.com,Bangalore,Mh,Electronics,UPI,1.0,56775.0,5.0,3964.0,Returned
+TXN100215,02-06-2024,Drishya Yohannan,adirabahri@gmail.com,Pune,Ts,Apparel,CARD,3.0,30000.0,12.0,42434.0,Cancelled
+TXN100216,02-05-2024,Ira Mandal,janand@datta-dar.biz,Pune,Mh,Electronics,NETBANKING,1.0,30000.0,10.0,41223.0,Returned
+TXN100217,09-01-2024,Samarth Chhabra,sanifaiyaz@krishna.info,Hyderabad,Dl,Electronics,NETBANKING,3.0,30000.0,5.0,72138.0,Completed
+TXN100219,18-05-2025,Diya Dasgupta,romil03@mannan.info,Pune,Dl,Electronics,UPI,2.0,30000.0,12.0,49323.0,Completed
+TXN100220,01-06-2025,Seher Ahuja,suhana94@hotmail.com,Pune,Ts,Electronics,NETBANKING,2.0,30000.0,10.0,3319.0,Cancelled
+TXN100222,31-07-2024,Saira Dani,vedika49@gmail.com,Hyderabad,Mh,Electronics,CARD,3.0,54658.0,5.0,43464.0,Completed
+TXN100224,14-04-2024,Taimur Gola,ranbir50@hotmail.com,Pune,Mh,Electronics,CARD,2.0,,10.0,788.0,Completed
+TXN100225,23-01-2024,Anay Chana,farhan07@yogi.com,Bangalore,Ka,Electronics,UPI,3.0,8529.0,15.0,1476.0,Returned
+TXN100227,25-02-2025,charvi chander, deviryan@karan.com ,Pune,Dl,Apparel,CARD,4.0,13571.0,12.0,259.0,Cancelled
+TXN100228,06-05-2025,Saksham Swamy,htandon@yahoo.com,Delhi,Ts,Home,NETBANKING,3.0,12284.0,,78765.0,Cancelled
+TXN100229, 29-02-2024 ,Diya Chaudhry,badal62@lalla.com,Pune,Ts,Electronics,CARD,1.0,16743.0,10.0,70451.0,Returned
+TXN100230,29-12-2024,Keya Arya,xsabharwal@arya.com,Pune,Mh,,COD,3.0,39268.0,12.0,46595.0,Completed
+TXN100231,19-05-2025,Ojas Dave,yganesan@hotmail.com,Pune,Mh,Electronics,CARD,1.0,14839.0,20.0,105.0,Completed
+TXN100232,13-05-2024,Shayak Deep,mchahal@balasubramanian-karnik.biz,Hyderabad,Dl,Electronics,UPI,2.0,38944.0,0.0,-69482.0,Cancelled
+TXN100233,22-12-2025,Hunar Jaggi,anikagokhale@loyal-buch.biz,Pune,Dl,Home,COD,2.0,30000.0,12.0,64358.0,Cancelled
+TXN100234,16-08-2024,,bariaayesha@jayaraman-baria.net,mumbai,Dl, Home ,CARD,2.0,48264.0,12.0,75582.0,Completed
+TXN100235,08-09-2025,Urvi Shetty,zsagar@gmail.com,Delhi,Mh,Electronics,NETBANKING,2.0,22203.0,5.0,,Completed
+TXN100236,26/12/2025,Mishti Sundaram,daliaelakshi@kara.com,Pune,Ka,Electronics,COD,2.0,16853.0,10.0,34140.0,Completed
+TXN100237,30-01-2025,Kiara Johal,ybhardwaj@buch-sood.biz,Pune,Ka,Apparel,NETBANKING,3.0,30000.0,0.0,63347.0,Completed
+TXN100238,07-04-2025,Vivaan Date,elakshikar@hotmail.com,Pune,Mh,Home,COD,1.0,30000.0,5.0,49712.0,
+TXN100239,12-12-2024,Onkar Char,qvenkatesh@yahoo.com,Mumbai,Mh,,CARD,1.0,30000.0,5.0,929.0,Completed
+TXN100240,13-07-2024,Vaibhav Bhatt,advikadas@saha.com,Bangalore,Ts, Home ,COD,3.0,16067.0,0.0,4783.0,Completed
+TXN100241,25-02-2024,Biju Kibe,lavanyakari@gmail.com,Pune,Ts,Apparel,CARD,1.0,2186.0,5.0,84148.0,Returned
+TXN100242,28-04-2024,Zoya Iyengar,gsur@hotmail.com,Mumbai,Dl,Electronics,NETBANKING,2.0,30000.0,10.0,24955.0,Cancelled
+TXN100243,26-03-2025,Faiyaz Gokhale,echoudhry@gmail.com,Pune,Ts,Electronics,CARD,1.0,30000.0,20.0,54762.0, Completed 
+TXN100244,31-01-2025,Riya Chakraborty,ahana-97@wali.com,Delhi,Ka,Electronics,NETBANKING,3.0,30000.0,12.0,5051.0,Completed
+TXN100245,04-04-2025,badal datta,bhandarikeya@gmail.com,Pune,Mh,Electronics, UPI ,4.0,30000.0,5.0,1311.0,Cancelled
+TXN100246,09-03-2024,Ahana  Chakrabarti,tejaskapur@kunda.com,Delhi,Dl,Home,NETBANKING,1.0,30000.0,0.0,54821.0,Completed
+TXN100248,09-10-2024,Suhana Banerjee,boraamira@gmail.com,Bangalore,Ka,Electronics,NETBANKING,3.0,45753.0,0.0,2300.0,Completed
+TXN100249,11-12-2024,Urvi Raj,fhegde@yahoo.com,Pune,Ka,Electronics,CARD,2.0,30000.0,10.0,35813.0,Completed
+TXN100250,28-03-2025,Yakshit Chaudhry,yacharya@contractor-kade.com,Bangalore,Ka,Home,,1.0,52371.0,0.0,4251.0,Completed
+TXN100252,01-06-2025,Adira Kota,annekiaan@yahoo.com,Bangalore,Mh,Electronics,COD,4.0,30000.0,5.0,4907.0,Cancelled
+TXN100253,16-06-2024,Amira Varkey,prerakbahl@varma-chopra.com,Hyderabad,Mh,Home,upi,4.0,3753.0,20.0,28591.0,Completed
+TXN100254,02-10-2024,Raunak Lalla,qsuresh@bahl.biz,Hyderabad,Mh,Apparel,CARD,2.0,39896.0,5.0,2602.0,Returned
+TXN100255,20-01-2025,Hiran Balakrishnan,oorjasathe@shroff.com,Pune,Ka,Home,NETBANKING,1.0,7205.0,20.0,3165.0,Cancelled
+TXN100258,03-12-2025,Hazel Devan,madhup34@chahal.com,Bangalore,Dl,Home,CARD,1.0,30000.0,0.0,1148.0,Completed
+TXN100259,27-11-2025,Indranil Verma,varghesemishti@yahoo.com,Pune,Dl,Electronics,COD,4.0,30000.0,10.0,4896.0,
+TXN100260,30-04-2024,Ira Sant,heerchakrabarti@dugar-vora.com,Delhi,Ts,Electronics,NETBANKING,2.0,33299.0,12.0,4440.0,Returned
+TXN100261,25-02-2024,Nakul Gokhale,ibhatia@yahoo.com,Pune,Dl,Apparel,NETBANKING,2.0,21234.0,0.0,64408.0,Cancelled
+TXN100262,11-10-2025,Rati Badal,balayaniruddh@yahoo.com,Pune,Mh,Electronics,NETBANKING,1.0,30000.0,12.0,3404.0,Returned
+TXN100264,15-11-2024,Yuvaan Sur,mannat06@yahoo.com,Delhi,Dl,Electronics,UPI,1.0,30000.0,15.0,4985.0,Returned
+TXN100265,04-12-2025,Pihu Ben,purabswamy@hotmail.com,Mumbai,,Electronics,CARD,4.0,1753.0,5.0,17697.0,Completed
+TXN100266,06-05-2024,Mahika Tak,krish55@lad.com,Pune,Ka,Home,UPI,1.0,3643.0,12.0,3087.0,returned
+TXN100267,30-03-2025,Nitara Tara,vaibhavraval@yahoo.com,Mumbai,Mh,Electronics,UPI,3.0,28082.0,12.0,68697.0,Returned
+TXN100268,17-04-2024,Lakshit Chaudhary,karnikyakshit@bali.com,Pune,Mh,Electronics,NETBANKING,2.0,40411.0,10.0,1752.0,Returned
+TXN100269,29-10-2024,Saksham Loyal,aroraalia@gmail.com,Pune,Ka,Home,CARD,1.0,1335.0,0.0,75755.0,Completed
+TXN100270,07-06-2025,Mannat Sachar,golepihu@sachdeva-srinivasan.com,Pune,,Apparel,COD,3.0,30926.0,0.0,423.0,Cancelled
+TXN100271,24-11-2025,Shayak Wason,charvi04@yahoo.com,Pune,Mh,Electronics,CARD,2.0,30000.0,15.0,82001.0,Cancelled
+ TXN100272 ,16-12-2024,Nirvi Kant,sakshambala@yahoo.com,Mumbai,Dl,Apparel,NETBANKING,4.0,,0.0,17868.0,Completed
+TXN100273,02-03-2025,Raunak Hora,inaaya-04@savant-ramachandran.biz,Delhi,Ka,Electronics,NETBANKING,3.0,40565.0,12.0,4057.0,Completed
+TXN100275,10-11-2025,Pihu Luthra,drishyadoctor@gmail.com,Hyderabad,Ts,Electronics,UPI,2.0,30000.0,15.0,713.0,Cancelled
+TXN100276,03-09-2024,Arhaan Lal,yuvraj-76@gmail.com,Delhi,Mh,,NETBANKING,2.0,30000.0,15.0,75608.0,Returned
+TXN100277,02-04-2025,Nakul Tank,bbalakrishnan@bassi.com,Bangalore,Mh,Electronics,NETBANKING,4.0,2848.0,0.0,79694.0,Returned
+TXN100279,29-12-2024,Jivika Garg,shayakkalla@yahoo.com,Pune,Ts,Home,UPI,1.0,59277.0,15.0,18908.0,Cancelled
+TXN100280,17-09-2025,anvi aurora,daliashanaya@gmail.com,Hyderabad,Ka,Electronics,NETBANKING,2.0,30000.0,0.0,54825.0,Returned
+TXN100281,13-04-2025,Indrans Kalla,nishithkaran@bakshi.com,Pune,Ka,Electronics,UPI,1.0,30000.0,20.0,23726.0,Completed
+TXN100282,16-04-2024,Miraya Dey,mohanlal41@talwar.com,Pune,Ts,apparel,NETBANKING,1.0,45884.0,10.0,,Returned
+TXN100283,16-05-2024,Charvi Comar,wchokshi@bhandari-bhasin.biz,Bangalore,Ts,Home,COD,1.0,41956.0,5.0,2480.0,Completed
+TXN100284,28-12-2025,Divij Dora,zsinha@hotmail.com,Delhi,Ts,Home,,3.0,30000.0,20.0,3519.0,Returned
+TXN100287,02-03-2025,Farhan Rattan,sahotaveer@dhingra.com,Pune,Ts,Electronics,UPI,3.0,30000.0,5.0,83571.0,Completed
+TXN100288,28-10-2024,Yuvraj  Dora,darshitchakrabarti@hotmail.com,Pune,Mh,Electronics,UPI,4.0,30000.0,10.0,73454.0,Completed
+TXN100290,15-03-2024,Nitya Jani,sjayaraman@kapadia-barad.com,Pune,Mh,Electronics,CARD,4.0,30000.0,0.0,46296.0,Cancelled
+TXN100291,05-12-2024,Sahil Rout,goelaniruddh@yahoo.com,Hyderabad,Ts,Apparel,UPI,1.0,30000.0,15.0,32002.0,Cancelled
+TXN100292,25-01-2025,Samar Dass,obaral@badal-brar.com,Mumbai,Dl,Home,UPI,1.0,30000.0,20.0,0.0,Completed
+TXN100293,30-10-2024,Hridaan Gour,ARAO@SEHGAL-SURA.INFO,Delhi,Mh,Electronics,CARD,1.0,35444.0,12.0,9081.0,Returned
+TXN100294,16-04-2024,Tanya Shukla,qdhawan@bir.com,Bangalore,Ka,Electronics,CARD,1.0,30000.0,0.0,11971.0,Completed
+TXN100295,14-09-2024,Mannat Taneja,vaibhavsachdev@gmail.com,Pune, Dl ,Apparel,NETBANKING,4.0,30000.0,15.0,238.0,Completed
+TXN100297,25-01-2025,Damini Borra,zaragoyal@deep.com,Mumbai,Mh,Electronics,card,4.0,30000.0,12.0,2541.0,Completed
+TXN100298,20-07-2025,,zoya41@dar.com,Pune,Mh,Apparel,,3.0,30000.0,5.0,54587.0,Completed
+TXN100299,07-07-2024,Prisha Dalal,tiyagill@hotmail.com,Pune,Mh,Electronics,UPI,1.0,30729.0,10.0,651.0,Completed
+TXN100300,21-07-2024,Ishita Seshadri,cmangal@mani.com,,Dl,Electronics,CARD,1.0,19186.0,5.0,4080.0,Cancelled
+TXN100301,23-09-2025,Hansh Bains,sehgalmehul@amble.biz,Pune,Ts,Home,COD,4.0,11551.0,10.0,1914.0,Cancelled
+,03-01-2025,Sahil Comar,yakshitbhat@talwar.info,Mumbai,Ka,Apparel,COD,3.0,32414.0,5.0,771.0,Completed
+TXN100303,05-07-2025,Mahika Lata,,Bangalore,Mh,Electronics,UPI,1.0,41894.0,20.0,76377.0,Completed
+TXN100304,18-07-2025,Mishti Tara,pviswanathan@hotmail.com,Delhi,Ka,Electronics,COD,4.0,30000.0,5.0,61409.0,Returned
+TXN100305,07-01-2025,Amani Lalla,mdivan@gmail.com,Hyderabad,Ts,Electronics,CARD,4.0,10934.0,20.0,1297.0,Cancelled
+TXN100306,11-02-2024,Dhruv Mandal,bainsbiju@hotmail.com,Pune,Dl,Home,CARD,1.0,44316.0,20.0,3279.0,Returned
+TXN100308,13-06-2025,Tarini Buch,neelofarsaran@zacharia-grover.com,Pune,Ts,Apparel,COD,3.0,30000.0,20.0,1364.0,Returned
+TXN100309,18-06-2024,KEYA CHAD,ichaudhary@bedi.com,Pune,Mh,Electronics,CARD,2.0,24238.0,12.0,3496.0,Completed
+TXN100310,08-05-2025,Heer Dyal,hrishita82@rajagopalan.info,Delhi,Mh,Apparel,UPI,2.0,3327.0,20.0,78140.0,Completed
+TXN100311,09-08-2025,Taimur Kapur,aaina89@gmail.com,Pune,Ts,Apparel,UPI,3.0,6119.0,15.0,3961.0,Completed
+TXN100312,12-08-2024,Tejas Chaudhuri,sumer23@wali-ahluwalia.com,Hyderabad,Ts,Electronics,COD,2.0,30000.0,15.0,78688.0,COMPLETED
+TXN100314,08-05-2025,Manikya Mahajan,zaina72@sura-rastogi.com,Delhi,Mh,Apparel,NETBANKING,3.0,57832.0,12.0,69944.0,Returned
+TXN100315,25-01-2025,Mehul Bora,armaansarna@gmail.com,Hyderabad,Ts,Electronics,NETBANKING,2.0,30000.0,5.0,2420.0,Cancelled
+TXN100317,07-06-2024,Lakshit Barad,kalitakismat@banik-deep.com,Pune,Ts,Apparel,COD,1.0,30000.0,5.0,4622.0,Completed
+TXN100318,14-01-2025,Urvi Dass,zaratailor@soni.biz,Pune,Ts,Home,NETBANKING,2.0,56533.0,12.0,30616.0,Completed
+TXN100319,,Anahi Walia,biswasaniruddh@sheth.com,Hyderabad,Ts,,CARD,4.0,42172.0,0.0,3963.0,Completed
+TXN100320,06-03-2024,Mohanlal Soni,divyanshboase@yahoo.com,Delhi,Mh,Apparel,NETBANKING,1.0,30000.0,12.0,78811.0,Returned
+TXN100323,26-07-2025,Navya Verma,TEJASBANIK@SANGHA-VALA.COM,Hyderabad,Dl,Electronics,CARD,4.0,26973.0,,23442.0,Completed
+TXN100324,30-05-2025,Ivan Trivedi,adahsibal@dash.info,Hyderabad,Ts,Home,COD,4.0,30000.0,5.0,3858.0,Completed
+TXN100326,12-02-2025,Akarsh Khalsa,mmander@hotmail.com,Pune,Ts,Electronics,NETBANKING,3.0,23669.0,20.0,35768.0,Returned
+TXN100327,23-07-2024,Lakshay Cheema,yakshit49@bail.com,Pune,Mh,Electronics,CARD,2.0,30000.0,5.0,14483.0,Returned
+TXN100329,15-08-2024,Dharmajan Brar,wasonabram@mandal.org,,Ka,Apparel,UPI,1.0,30000.0,-12.0,23411.0,Returned
+TXN100331,27-04-2025,Riaan Grover,ZGANGULY@HOTMAIL.COM,Pune,Ka,Apparel,CARD,4.0,30000.0,10.0,2390.0,Completed
+TXN100332,08-08-2025,Inaaya  Chaudhary,divyanshdevan@yahoo.com,Pune,Mh,Home,CARD,1.0,30000.0,5.0,1325.0,Completed
+TXN100333,29-Jun-2024,Saanvi Mall,bhattivihaan@lad.biz,Hyderabad,Ts,Home,NETBANKING,3.0,16947.0,,13472.0,Completed
+TXN100334,17-09-2024,Yakshit Sethi,mahikamandal@hotmail.com,Mumbai,,Home,COD,3.0,30000.0,10.0,3099.0,Cancelled
+TXN100335,26-11-2025,Jayant Dhar,kiara99@balasubramanian-chaudhry.info,Delhi,Ts,Electronics,COD,-3.0,30000.0,12.0,742.0,Cancelled
+TXN100336,,Mamooty Bava,virkindrans@ganesan.com,Pune,Dl,Apparel,NETBANKING,1.0,5684.0,10.0,2668.0,Cancelled
+TXN100337,28-12-2025,Mamooty Karan,auroratejas@gmail.com,Pune,Ka,Home,NETBANKING,4.0,11465.0,0.0,2022.0,Completed
+TXN100339,12-11-2024,Dhanuk Doshi,pbrar@mander.org,Mumbai,Mh,Electronics,CARD,1.0,30000.0,10.0,3927.0,Returned
+TXN100340,18-05-2024,Raunak Ranganathan,sharmaishaan@ram-garde.com,Pune,Ts,Apparel,NETBANKING,1.0,30000.0,10.0,63631.0,Completed
+TXN100341,28-03-2025,,dewanmanjari@yahoo.com,Pune,Dl,Electronics,UPI,1.0,53936.0,10.0,38086.0,Returned
+TXN100342,03-05-2025,Adah Kala,chaudharyvedika@hotmail.com,Hyderabad,Dl,Electronics,UPI,1.0,24987.0,15.0,3680.0,Completed
+TXN100343,16-06-2024,,udevi@yahoo.com,Hyderabad,Ka,Electronics,COD,1.0,28171.0,20.0,2327.0,Cancelled
+TXN100345,20-01-2024,Navya Mann,hazelrajagopal@hotmail.com,Pune,Mh,Electronics,COD,3.0,30000.0,12.0,1575.0,Completed
+TXN100346,16-01-2024,Manikya Ramachandran,khushi44@yahoo.com,Pune,Ka,Home,NETBANKING,1.0,22143.0,5.0,2283.0,Completed
+TXN100347,10-07-2025,Aarav Khalsa,nshroff@yahoo.com,Hyderabad,Dl,Apparel,UPI,1.0,50841.0,15.0,58559.0,Completed
+TXN100349,07-05-2025,Elakshi Chad,saanvirege@gupta.com,Pune,Mh,Electronics,CARD,4.0,21767.0,5.0,36688.0,Returned
+,30-12-2024,Lagan Uppal,lavanyabalakrishnan@khosla-bassi.net,Hyderabad,Mh,Electronics,NETBANKING,2.0,30000.0,15.0,274.0,Cancelled
+TXN100353,05-09-2025,Tarini Raj,samiha22@hayer.net,Pune,Ts,Electronics,NETBANKING,3.0,30000.0,20.0,48618.0,Returned
+TXN100354,08-07-2024,Eshani Chatterjee,keya68@dubey.com,Pune,Ts,Electronics,COD,1.0,30000.0,5.0,69190.0,Cancelled
+TXN100355,26-11-2024,Shamik Mangal,trisha07@hotmail.com,Pune,Ts,Electronics,UPI,2.0,12207.0,5.0,14531.0,Completed
+TXN100356,02-02-2024,Mamooty Yohannan,zdevan@gmail.com,Bangalore,Ka,Home,UPI,3.0,14965.0,0.0,27859.0,Returned
+TXN100357,16-10-2025,Raghav Golla,diyaray@yahoo.com,Mumbai,Dl,Electronics,COD,1.0,3164.0,10.0,10715.0,completed
+TXN100358,24-08-2024,Hrishita Soman,dixitjayesh@devi.com,Delhi,Mh,Electronics,NETBANKING,1.0,,12.0,60625.0,Completed
+TXN100359,03-07-2024,Vaibhav Wadhwa,hegdemanikya@tandon.org,Bangalore,Mh,Apparel,COD,3.0,30000.0,10.0,3627.0,Completed
+TXN100360,30-07-2025,Rania Bera,ychakraborty@gmail.com,Delhi,Dl,Home,NETBANKING,4.0,26523.0,12.0,5043.0,Completed
+TXN100362,21-05-2024,Ranbir Raval,tejas47@hotmail.com,Pune,Mh,Home,COD,1.0,30000.0,20.0,732.0,Returned
+TXN100363,26-06-2024,,WGARA@HOTMAIL.COM,Bangalore,Ts,Electronics,COD,1.0,30000.0,0.0,2839.0,Returned
+TXN100364,02-03-2025,Vivaan Grover,dishani36@mani.org,Hyderabad,Mh,Electronics,NETBANKING,1.0,20474.0,,71269.0,Cancelled
+TXN100365,29-05-2025,Shanaya Sridhar,arhaankrishnan@gmail.com,Bangalore,Ka,Apparel,UPI,2.0,30000.0,15.0,1182.0,Completed
+TXN100367,08-02-2025,Samaira Lata,gadebaiju@tank-krishnan.net,Delhi,Ts,Electronics,CARD,1.0,30000.0,10.0,75999.0,Returned
+TXN100368,09-03-2025,Riaan Kothari,manjarihora@dugal.net,Pune,Ts,Electronics,COD,2.0,30000.0,20.0,19612.0,Completed
+TXN100369,23-07-2024,Advika Varkey,ltalwar@lall-talwar.com,Bangalore,Mh,Electronics,UPI,2.0,41198.0,10.0,2300.0,Cancelled
+TXN100370,05-04-2025,,lagan50@hotmail.com,Bangalore,Ts,Electronics,CARD,1.0,30000.0,,63811.0,Returned
+TXN100371,19-08-2025,Renee Seth,samairaramesh@hotmail.com,Pune,Mh,Electronics,COD,2.0,30000.0,0.0,61443.0,
+TXN100372,07-11-2025,Tejas Dhawan,mamooty94@bhasin.info,Bangalore,Dl,Electronics,UPI,3.0,30000.0,5.0,50399.0,Cancelled
+TXN100373,11-05-2025,Zara Mammen,zara23@hotmail.com,Pune,Mh,Apparel,UPI,1.0,30000.0,10.0,64716.0,Completed
+TXN100374,21-12-2024,Farhan Ramanathan,othaker@gmail.com,Pune,Mh,Home,UPI,3.0,30000.0,0.0,73237.0,Completed
+TXN100375,15-12-2024,Navya Aggarwal,kabir56@srinivasan.com,Pune,Ka,Electronics,NETBANKING,2.0,38045.0,15.0,2797.0,Completed
+TXN100376,30-07-2024,Mamooty Mallick,ESHANI26@KAUL-BORDE.ORG,Bangalore,Mh,Electronics,COD,1.0,30000.0,5.0,86513.0,Cancelled
+TXN100377,10-03-2024,,kauloorja@chander.com,Pune,Mh,Home,CARD,1.0,30000.0,15.0,2585.0,Cancelled
+TXN100379,17-05-2024,Aayush Issac,ibhardwaj@vala.com,Bangalore,Dl,Electronics,NETBANKING,4.0,31554.0,5.0,25830.0,Returned
+TXN100380,16-01-2024,Ojas Sarin,shrayrastogi@gmail.com,Pune,Mh,Electronics,UPI,2.0,30000.0,12.0,43084.0,
+TXN100381,18-02-2025,Saksham Khalsa,ranbirdube@hotmail.com,Hyderabad,Ka,Home,NETBANKING,1.0,49158.0,20.0,3799.0,Completed
+TXN100382,08-09-2024,Elakshi Bora,qranganathan@gmail.com,Bangalore,Mh,Apparel,UPI,2.0,30000.0,15.0,2442.0,Completed
+TXN100383,08-03-2025,Tara Loke,yashvi30@dara-raja.com,Bangalore,Ts,Electronics,NETBANKING,4.0,6427.0,5.0,,Returned
+TXN100385,26-04-2024,Misha Master,urvibose@vohra-varty.com,Pune,Ts,Apparel,CARD,4.0,30000.0,0.0,22898.0,Completed
+TXN100386,28-05-2024, Dhanuk Varkey ,rdeshmukh@gmail.com,Mumbai,Dl,Home,NETBANKING,3.0,41555.0,0.0,17745.0,Cancelled
+TXN100387,13-01-2024,Bhamini Batra,keya66@hotmail.com,Delhi,Mh,Apparel,CARD,2.0,30000.0,15.0,54259.0,Completed
+TXN100388,07-09-2024,Umang Majumdar,wvarma@kar.com,Bangalore,Ts,Electronics,UPI,2.0,10216.0,12.0,46246.0,Completed
+TXN100389,14-11-2025,Yashvi Majumdar,vsuri@hotmail.com,Pune,Mh,Electronics,UPI,-4.0,12181.0,12.0,37774.0,Returned
+TXN100391,17-05-2024,Rasha Ratta,vivaan04@hotmail.com,Pune,Ts,Apparel,CARD,2.0,40611.0,0.0,75390.0,Returned
+TXN100392,06-12-2025,Vivaan Raja,ganeshnavya@shanker-kapoor.org,Bangalore,Dl,Apparel,COD,3.0,30000.0,5.0,4709.0,Returned
+TXN100393,19-05-2025,Rohan Dasgupta,zoya75@hotmail.com,Pune,Dl,Electronics,UPI,1.0,30000.0,0.0,1798.0,Returned
+TXN100394,16-02-2024,Bhamini Hayer,jjhaveri@gmail.com,Bangalore,Mh,Electronics,CARD,3.0,17173.0,10.0,4250.0,Completed
+TXN100395,26-04-2024,Tara Saraf,myra05@gmail.com,Bangalore,Ts,Electronics,CARD,2.0,30000.0,12.0,63297.0,Completed
+TXN100396,08-05-2025,Taran Sachar,tsant@rama-walia.com,Hyderabad,Ts,Home,NETBANKING,4.0,49166.0,20.0,4728.0,Completed
+TXN100397,01-08-2024,Amani Bhasin,mohanlal77@hotmail.com,Hyderabad,Dl,Electronics,CARD,3.0,55598.0,10.0,49683.0,Returned
+TXN100398,10-07-2024,Jayant Thakur,psidhu@deep.com,Hyderabad,Dl,Home,UPI,3.0,27623.0,15.0,3144.0,Cancelled
+TXN100399,09-08-2024,Mamooty Bora,charvi14@yahoo.com,Pune,Mh,Electronics,UPI,4.0,33660.0,15.0,66043.0,Cancelled
+TXN100400,10-05-2025,Indrans Vaidya,bhaminicomar@shah.biz,Hyderabad,Dl,Electronics,UPI,1.0,44849.0,5.0,3863.0,Completed
+TXN100402,16-10-2025,Yasmin Chaudry,shaankapadia@subramaniam-vaidya.org,Pune,Dl,Home,COD,4.0,44482.0,10.0,1390.0,Completed
+TXN100403,16-01-2024,Anika Sekhon,samarray@bhakta.info,Pune,Mh,Home,COD,3.0,30000.0,20.0,32589.0,Cancelled
+TXN100404,19-09-2025,Aarna Balakrishnan,indranilsachdeva@hotmail.com,Pune,Mh,Electronics,NETBANKING,1.0,30000.0,0.0,3593.0,Completed
+TXN100405,,Anay Krishnamurthy,sairasoman@saran.com,Hyderabad,Ka,Home,COD,3.0,54071.0,12.0,88432.0,
+TXN100406,04-08-2025,Purab Bhattacharyya,bhaminibarad@gokhale.com,Bangalore,Ka,Electronics, NETBANKING ,3.0,30000.0,,30868.0,Cancelled
+TXN100407,,Kiara Dhar,DARTARAN@YAHOO.COM,Bangalore,Dl,Home,NETBANKING,4.0,2483.0,15.0,2979.0,Returned
+TXN100408,23-06-2024,Jayan Batta,baiju38@chakraborty.biz,Delhi,Mh,Electronics,NETBANKING,1.0,21856.0,10.0,3876.0,Returned
+TXN100409,01-09-2024,Kismat Karnik,chakrabortyarmaan@dhingra-grewal.com,Mumbai,Ka,Electronics,COD,2.0,30000.0,15.0,74845.0,Completed
+TXN100410,09-11-2025,Hunar Chawla,samimadhup@gmail.com,Bangalore,Ts,Apparel,UPI,1.0,30000.0,10.0,899.0,Completed
+TXN100412,07-11-2025,Yasmin Chowdhury,aainajhaveri@kata.info,Mumbai,Ts,Apparel,CARD,2.0,30000.0,10.0,2594.0,Cancelled
+TXN100413,01-04-2024,Khushi Choudhry,amirasubramanian@gupta-choudhury.com,Delhi,Ka,Electronics,cod,1.0,24697.0,0.0,73904.0,Cancelled
+TXN100414,01-02-2024,Baiju Zacharia,deepseher@yahoo.com,Mumbai,Dl,Apparel,NETBANKING,4.0,29020.0,12.0,23229.0,Completed
+TXN100415,22-07-2025,Zain Chokshi,prerak56@gmail.com,Hyderabad,Ka,Electronics,COD,2.0,9300.0,0.0,85485.0,Returned
+TXN100416,, Divij Bal ,anika28@gmail.com,Pune,mh,Apparel,NETBANKING,1.0,-28398.0,15.0,3574.0,Returned
+TXN100417,29-12-2024,Shamik Bawa,kdoshi@hotmail.com,Pune,Ts,Apparel,CARD,1.0,30000.0,20.0,76043.0,Completed
+TXN100418,04-08-2025,Vidur Keer,zbhagat@bawa.com,Delhi,Ka,Electronics,CARD,1.0,30000.0,15.0,68257.0,Completed
+TXN100419,28-04-2025,Lakshay Bhandari,ksoman@yahoo.com,Bangalore,Mh,Home,UPI,3.0,35563.0,15.0,4299.0,Cancelled
+TXN100420,07-03-2025,Vivaan Behl,virknirvi@khatri.com,Pune,Dl,Electronics,UPI,1.0,30000.0,12.0,74386.0,Returned
+TXN100422,22-09-2025,Lagan Saha,davenayantara@gmail.com,Pune,Mh,Electronics,CARD,4.0,24733.0,10.0,31458.0, Completed 
+TXN100423,17-12-2024,Riya Doctor,shenoykanav@yahoo.com,Delhi,Mh,Apparel,NETBANKING,4.0,30000.0,12.0,84068.0,Cancelled
+txn100424,25-02-2024,Zara Dhar,indranildalal@hotmail.com,Pune,Mh,Electronics,NETBANKING,4.0,30000.0,15.0,2014.0,Returned
+TXN100425,30-04-2025,Samar Kala,khora@yahoo.com,Mumbai,Mh,Home,NETBANKING,4.0,30000.0,20.0,897.0,Returned
+TXN100426, 17-09-2025 ,Nayantara Swamy,schandran@gopal.info,Pune,Dl,Home,UPI,3.0,30000.0,15.0,89011.0,Cancelled
+TXN100427,24-11-2025,Miraan Manne,ANIRUDDHTAK@YAHOO.COM,Delhi,Mh,Electronics,UPI,1.0,27451.0,20.0,3753.0,Completed
+TXN100429,03-11-2025,Arnav Krishna,reyanshbadal@hotmail.com,Hyderabad,Mh,Electronics,CARD,,30000.0,12.0,3814.0,Returned
+TXN100430,09-12-2025,Uthkarsh Mahal,aarna45@bumb.info,Pune,Dl,Electronics,UPI,3.0,51428.0,15.0,51433.0,Cancelled
+TXN100433,17-12-2025,Zaina Bava,sanionkar@anne.com,Pune, Ts ,Apparel,NETBANKING,4.0,26970.0,20.0,127.0,Returned
+TXN100434,04-05-2024,Nakul Mahal,rhalder@borah.org,Pune,Dl,Home,NETBANKING,1.0,41936.0,10.0,70574.0,Returned
+TXN100435,23-10-2024,Zain Sahota,uvohra@kala.com,Pune,Ka,Electronics,COD,,59250.0,12.0,47589.0,Returned
+TXN100436,13-07-2024,Gatik Chaudry,jivikajohal@yahoo.com,Bangalore,Ts,Electronics,,4.0,30000.0,-15.0,70484.0,Completed
+TXN100437,13-12-2024,Sumer Varghese,dinsumer@gmail.com,Pune,Ka,Electronics,CARD,1.0,30539.0,12.0,76436.0,Completed
+,18-04-2024,Krish Sarin,prisha16@yahoo.com,Delhi,,Electronics,card,4.0,30000.0,10.0,16333.0,Cancelled
+TXN100440,06-08-2024,Yashvi Sandal,neysa58@dugar.org,Pune,Mh,Electronics,COD,2.0,30000.0,5.0,48987.0,Returned
+TXN100442,24-12-2025,Shray Sem,fkrish@gmail.com,Mumbai,Ka,Electronics,card,2.0,30000.0,20.0,59537.0,Completed
+TXN100443,17-09-2025,Lavanya Kibe,,Bangalore,Ka,Electronics,COD,3.0,27945.0,20.0,31385.0,Completed
+TXN100444,25-09-2025,Hridaan Ramachandran,barmanalisha@bandi.com,Delhi,Ts,Electronics,NETBANKING,2.0,18615.0,5.0,1322.0,Returned
+TXN100445,29-06-2024,Inaaya  Majumdar,mohanlalchaudhuri@yahoo.com,Pune,Dl,Home,CARD,4.0,30000.0,20.0,59894.0,Completed
+TXN100446,04-07-2025,Purab Dutta,dbasak@gmail.com,Mumbai,Ts,Electronics,UPI,2.0,30000.0,20.0,2770.0,Completed
+TXN100447,24-11-2025,Onkar Bahri,ojasrajagopalan@krish-goel.com,Pune,Dl,Electronics,UPI,2.0,30000.0,5.0,49721.0,Returned
+TXN100448,22-08-2025,Heer Kadakia,ygarg@gara-singhal.com,Pune,Mh,Apparel,CARD,4.0,,15.0,3037.0,Completed
+TXN100449,09-12-2024,Jivin Chokshi,dharmanikya@dalia.com,Pune,Dl,electronics,UPI,4.0,30000.0,5.0,1901.0,Completed
+TXN100450,15-10-2025,Lakshit Dugar,darvaibhav@gmail.com,Delhi,Ts,Electronics,UPI,4.0,30000.0,5.0,3978.0,Cancelled
+TXN100451,15-01-2024,Arnav Lad,,Pune,Mh,Home,NETBANKING,1.0,15075.0,20.0,1165.0,Completed
+TXN100452,26-04-2025,Ranbir Devi,prerakdevi@madan.biz,Mumbai,Ts,Apparel,NETBANKING,1.0,30000.0,5.0,11390.0,Returned
+TXN100453,11-08-2024,Jhanvi Dugal,yakshitjani@dixit-balasubramanian.com,Bangalore, Mh ,Electronics,NETBANKING,3.0,30000.0,20.0,299.0,Returned
+TXN100454,21-05-2024,Pihu Mander,rania60@hotmail.com,Hyderabad,Dl,Apparel,UPI,1.0,30000.0,20.0,2529.0,Cancelled
+TXN100455,15-12-2025,Piya Chanda,warrioraniruddh@joshi-dugal.net,Hyderabad,Mh,Electronics,COD,1.0,30000.0,0.0,3237.0,Returned
+TXN100457,24-11-2024,Ivan Bhargava,tejas66@manne-amble.org,Bangalore,Ka,Home,UPI,1.0,30000.0,15.0,64230.0,Returned
+TXN100458,27-12-2025,Siya Kaul,kotasuhana@hotmail.com,Pune,Ka,Home,UPI,2.0,30000.0,0.0,11008.0,Cancelled
+TXN100459,19-03-2024,Tanya Mallick,hunar27@gmail.com,Bangalore,Mh,Apparel,CARD,2.0,34623.0,10.0,55096.0,Returned
+TXN100460,21-12-2024,Manjari Raju,doshiazad@gmail.com,PUNE,Dl,Electronics,UPI,1.0,57633.0,20.0,2851.0,Cancelled
+TXN100461,02-11-2025,Tushar Madan,ARHAANDHINGRA@DESHMUKH-RAMA.COM,Delhi,Ts,Apparel,netbanking,3.0,37675.0,,23009.0,Returned
+TXN100462,15-01-2025,Hazel Wagle,jbobal@hotmail.com,Pune,Mh,Home,COD,4.0,11402.0,12.0,70665.0,Completed
+TXN100463,26-12-2025,Mannat Anand,,Pune,Mh,Electronics,UPI,1.0,21250.0,15.0,34632.0,Completed
+TXN100464,29-07-2025,Anahita Bhasin,lakshay64@hotmail.com,Pune,Mh,Home,NETBANKING,1.0,30000.0,0.0,3414.0,Completed
+TXN100465,14-04-2025,Miraya Vasa,dharmajan50@bajwa.org,Bangalore,Ts,Home,COD,4.0,30000.0,,1304.0,Cancelled
+TXN100466,06-12-2025,Neelofar Maharaj,taranbarad@gmail.com,Pune,Mh,Electronics,COD,1.0,26821.0,15.0,857.0,Completed
+TXN100467,14-09-2025,Nirvi Viswanathan,subramaniansamaira@gmail.com,Pune,Dl,Electronics,UPI,1.0,30000.0,12.0,815.0,Completed
+TXN100468,17-05-2025,Lakshay Bhatt,jayeshdubey@gmail.com,PUNE,Dl,Apparel,CARD,4.0,30000.0,10.0,2431.0,Cancelled
+TXN100469,11-11-2024,Romil Dhar,iradixit@dugal.biz,Pune,Mh,Apparel,NETBANKING,4.0,19415.0,12.0,56052.0,Completed
+TXN100470,27-05-2024,Sumer Sahota,andrasahil@yahoo.com,Hyderabad,,Home,UPI,1.0,30000.0,0.0,3454.0,Returned
+TXN100471,28-06-2024,Priyansh Sane,hariazad@karnik-agate.com,Hyderabad, Mh ,Electronics,CARD,4.0,30000.0,0.0,,Returned
+TXN100472,26-07-2025,Charvi Hari,kavya43@gmail.com,Hyderabad,Mh,Electronics,COD,3.0,30000.0,0.0,2456.0,Completed
+TXN100473,18-05-2025,Indrajit Devi,ahana-sahota@yahoo.com,Pune,Mh,Home,NETBANKING,1.0,30000.0,,4733.0,Cancelled
+TXN100474,05-10-2025,Piya Karpe,priyanshbadal@talwar.org,Hyderabad,Mh,Home,UPI,3.0,11172.0,5.0,42401.0,Cancelled
+TXN100475,16-06-2024,Tiya Mannan,frana@yahoo.com,Bangalore,Dl,Electronics,COD,3.0,35208.0,20.0,25903.0,Completed
+TXN100476,10-07-2025,Umang Sampath,divijraval@yahoo.com,Hyderabad,Dl,Home,COD,1.0,30000.0,5.0,1221.0,Cancelled
+TXN100477,11-05-2025,Jayesh Jain, schaudry@gmail.com ,Pune,,Electronics,CARD,1.0,14990.0,20.0,80903.0,Returned
+TXN100479,27-12-2025,Nayantara Sarraf,kbansal@yahoo.com,Pune,Mh,Electronics,CARD,2.0,20647.0,-5.0,743.0,Completed
+TXN100481,04-11-2024,Damini Kalla,nirvaansharaf@karan.com,Hyderabad,Mh,Electronics,CARD,2.0,30000.0,0.0,1292.0,Cancelled
+TXN100482,26-12-2024,Madhup Mammen,jivin22@gmail.com,Bangalore,Ts,Electronics,UPI,1.0,54212.0,20.0,1669.0,Completed
+TXN100484,10-03-2025,Raunak Kapur,nitya93@bandi.com,Pune,,Electronics,NETBANKING,1.0,34560.0,15.0,47849.0,Completed
+txn100485,01-12-2024,Aayush Swaminathan,ishita16@gmail.com,Mumbai,Ts,Home,NETBANKING,2.0,30000.0,10.0,56593.0,Returned
+TXN100487,21-06-2024,samarth kunda,dayalshalv@biswas.biz,Pune,Mh,Apparel,UPI,2.0,30000.0,12.0,2381.0,Returned
+TXN100488,30-12-2024,Faiyaz Upadhyay,mbobal@yahoo.com,,Ka,Home,CARD,4.0,7580.0,10.0,64638.0,Completed
+TXN100490,22-04-2025,Tara Dora,telladhanuk@yahoo.com,Mumbai,Ts,Home,COD,1.0,36323.0,0.0,1075.0,Returned
+TXN100491,18-11-2024,Shlok Krish,nirvaanthaker@kant.com,pune,Mh,Electronics,COD,2.0,30000.0,5.0,0.0,Completed
+TXN100492,05-08-2025,Eshani Saha,mishabhalla@dutta.com,Bangalore,Ts,Apparel,NETBANKING,1.0,56490.0,20.0,3306.0,Returned
+TXN100493,28-08-2025,Siya Singh,manjaridada@hotmail.com,Pune,Dl,Home,UPI,1.0,39196.0,5.0,48526.0,Cancelled
+TXN100494,24-01-2025,kimaya karpe,ADVIKRAU@GMAIL.COM,Pune,Ka,Home,UPI,2.0,16727.0,12.0,41407.0,Completed
+TXN100495,08-11-2024,Neysa Sekhon,daminimanne@hotmail.com,Delhi,Dl,Electronics,NETBANKING,4.0,30000.0,10.0,3174.0,Cancelled
+TXN100496,21-01-2025,Shray Bhattacharyya,nsarin@sharaf.com,Pune,Ka,Electronics,CARD,3.0,30000.0,5.0,2553.0,Returned
+TXN100497,25-07-2024,Misha Lala,inaaya-15@sachar-sankaran.net,Hyderabad,Mh,Electronics,COD,3.0,30000.0,20.0,53194.0,Completed
+TXN100499,,Kaira Dash,ddhingra@bhasin.com,Mumbai,Dl,Apparel,CARD,1.0,41646.0,20.0,1844.0,Cancelled
+TXN100500,15-10-2025,Navya Gola,shanindrajit@yahoo.com,Hyderabad,Ka,Electronics,CARD,3.0,30809.0,5.0,2559.0,returned
+TXN100501,22-11-2024,Shamik Borde,srinivaseshani@contractor-hayer.com,Bangalore,Mh,Apparel,COD,3.0,42839.0,10.0,2034.0,Completed
+txn100504,20-02-2025,Vivaan Wason,anahi46@gmail.com,Pune,Ka,Electronics,CARD,1.0,37919.0,20.0,4854.0,Returned
+TXN100505,02-04-2024,Anaya Trivedi,mishagrover@lall.com,Hyderabad,Dl,Home,NETBANKING,2.0,28213.0,5.0,14500.0,cancelled
+TXN100506,26-03-2025,Madhav Bali,piyakrishnan@yahoo.com,Pune,Ka,Home,UPI,3.0,30000.0,15.0,2118.0,Completed
+TXN100507,06-01-2025,Umang Mani,kanav43@hotmail.com,Pune,Mh,Electronics,UPI,2.0,30000.0,10.0,84248.0,Completed
+TXN100508,29-03-2025,Mahika Master,duttaonkar@mander-dhingra.com,Mumbai,Dl,Home,,2.0,19991.0,5.0,2698.0,Completed
+TXN100509,07-10-2024,Shanaya Som,lagan07@gmail.com,mumbai,Ka,Apparel,COD,4.0,57959.0,5.0,34705.0,Cancelled
+TXN100510,06-03-2025,Dishani Atwal,rreddy@yahoo.com,Bangalore,Dl,Apparel,UPI,1.0,42533.0,12.0,58617.0,Returned
+TXN100511,23-07-2024,Kimaya Manda,iahluwalia@yahoo.com,Pune,Mh,Electronics,CARD,1.0,47264.0,20.0,2716.0,Returned
+TXN100512,16-05-2024,Darshit Trivedi,sanechirag@khurana.biz,Hyderabad,Dl,Home,CARD,1.0,30000.0,5.0,52076.0,Completed
+TXN100513,24-01-2024,Divyansh Chakraborty,hiransur@mani-arya.org,Bangalore,Mh,Electronics,NETBANKING,2.0,17656.0,0.0,3613.0,Completed
+TXN100514,01-04-2024,Parinaaz Mall,ghoshvardaniya@anne.com,Delhi,Mh,Electronics,NETBANKING,4.0,30000.0,0.0,29923.0,Cancelled
+TXN100515,21-10-2024,Nirvi Konda,takriaan@gmail.com, Mumbai ,Mh,Electronics,COD,2.0,27915.0,15.0,335.0, Cancelled 
+TXN100516,29-08-2024,Indrans Ravel,rattananiruddh@gmail.com,pune,Ts,Apparel,UPI,1.0,31228.0,10.0,1838.0,returned
+TXN100518,08-02-2025,Zara Venkatesh,suhana25@mahal.com,Delhi,Mh,Electronics,COD,2.0,30000.0,10.0,61852.0,Cancelled
+TXN100519,28-12-2025,Sumer Sabharwal,nirvi69@hotmail.com,Pune,Dl,Electronics,CARD,4.0,30000.0,12.0,3623.0, Cancelled 
+TXN100520,19-09-2025,Romil Keer,aayushbora@yahoo.com,Delhi,Dl,Apparel,CARD,3.0,30000.0,5.0,73333.0,Completed
+TXN100521,01-06-2024,Biju Sachdeva,fateh43@vohra.com,Mumbai,Dl,Electronics,NETBANKING,4.0,30000.0,0.0,3020.0,Returned
+TXN100522, 19-05-2025 ,Vardaniya Chaudhary,shayak19@hotmail.com,Pune,Mh,Home,UPI,2.0,30000.0,5.0,4267.0,Completed
+TXN100524,28-11-2025,Mehul Hayre,bijuhari@garde.org,Pune,Ts,Electronics,COD,,2392.0,15.0,4030.0,Cancelled
+TXN100525,31-08-2025,Manjari Apte,aaravjha@gmail.com,Pune,Ts,Apparel,COD,1.0,8975.0,0.0,2417.0,Completed
+TXN100526,13-03-2024,Vedika Deep,fchoudhary@hotmail.com,Pune,Ka,Home,CARD,2.0,30000.0,0.0,3188.0,Returned
+TXN100527,16-02-2025,Devansh Kalita,ltak@yahoo.com,Bangalore,Mh,Electronics,COD,4.0,30000.0,12.0,1175.0,Completed
+TXN100528,11-01-2025,KABIR CHAUHAN,sachdevdiya@taneja.info,Mumbai,Ka,Home,NETBANKING,1.0,30000.0,10.0,1626.0,Returned
+TXN100530,03-11-2024,Aradhya Sachdeva,umang66@yahoo.com,Pune,Mh,Apparel,,1.0,3627.0,0.0,981.0,Returned
+TXN100531,2024/06/04,Bhavin Dyal,inaaya-krish@kade.info,Hyderabad,Dl,Home, COD ,1.0,5858.0,0.0,87214.0,Completed
+TXN100533,10-09-2025,Kimaya Sidhu,kadakiakiara@hotmail.com,Mumbai,Ts,Electronics,UPI,4.0,8146.0,5.0,4008.0,Returned
+TXN100534,04-11-2025,Shray Gara,ayeshadhawan@singh.biz,Mumbai,Dl,Home,NETBANKING,3.0,6243.0,5.0,2318.0,Completed
+TXN100535,13/12/2025,Rohan De,ekurian@varghese-sharma.com,Pune,Ka,Electronics,CARD,4.0,55687.0,0.0,39941.0,RETURNED
+TXN100538,25-08-2024,Ayesha Desai,ESHANISHARMA@GMAIL.COM,Mumbai,Ts,Home,UPI,3.0,30000.0,15.0,4153.0,Returned
+TXN100539,15-12-2025,Stuvan Chander,indrajitsarma@rama.info,Bangalore,Mh,Apparel,COD,4.0,15711.0,20.0,44953.0,Cancelled
+TXN100540,29-12-2025,Kabir Thakur,guhaakarsh@hayer.org,Bangalore,Dl,Apparel,CARD,1.0,30000.0,12.0,11797.0,Completed
+TXN100541,23-07-2024,Nayantara Chanda,manikya31@chakraborty.net,Hyderabad,,Apparel,COD,2.0,14225.0,0.0,2236.0,Completed
+TXN100542,27-06-2024,Pihu Kuruvilla,keerarmaan@anand.info,Pune,MH,Home,NETBANKING,1.0,40972.0,0.0,1935.0,Cancelled
+TXN100543,14-12-2024,Lavanya Raval,benyuvaan@walla.info,Hyderabad,Ts,Home,CARD,1.0,40102.0,12.0,3686.0,Completed
+TXN100544,18-04-2024,Samar Uppal,aayushbobal@hotmail.com,Hyderabad,Mh,Electronics,UPI,2.0,41782.0,5.0,1386.0,Returned
+TXN100545,02-06-2025,Azad Dar,cmall@kannan.com,Pune,Dl,Home,CARD,1.0,56113.0,15.0,54993.0,Returned
+TXN100546,15-12-2024,Anaya Randhawa,,Pune,,Apparel,COD,2.0,30000.0,5.0,3612.0,Returned
+TXN100547,14-04-2025,Sara Sanghvi,tsathe@yahoo.com,Bangalore,Dl,Electronics,NETBANKING,2.0,,12.0,68309.0,Cancelled
+TXN100548,18-11-2024,Baiju Gulati,arhaan63@yahoo.com,Mumbai,Mh,Apparel,UPI,2.0,59646.0,12.0,4358.0,Returned
+,,Armaan Setty,samarth22@gmail.com,Hyderabad,Dl,Home,COD,1.0,30000.0,20.0,1303.0,Returned
+TXN100550,21-10-2025,Azad Ramachandran,vardaniya19@hotmail.com,Hyderabad,Ts,Apparel,COD,4.0,51316.0,10.0,402.0,RETURNED
+TXN100551,09-05-2024,Tiya Chandran,bhardwajpriyansh@kothari.com,Pune,Mh,Home,COD,2.0,2034.0,20.0,78160.0,Cancelled
+TXN100553,13-12-2024,Tejas Gala,daminivarkey@raja.com,Delhi,Ts,Electronics,COD,3.0,19147.0,12.0,50001.0,Completed
+TXN100554,01-12-2024,Ela Ram,manjarisama@datta.com,Hyderabad,Dl,Apparel,UPI,2.0,30000.0,15.0,11240.0,Returned
+TXN100555,13-05-2024,Jivika Bhakta,aarush40@gmail.com,pune,Ts,Apparel,NETBANKING,3.0,0.0,12.0,3705.0,Returned
+,15-06-2024,Adira Mandal,miraan89@khanna.com,Bangalore,Ka,Electronics,UPI,2.0,30000.0,0.0,4679.0,Completed
+TXN100559,14-07-2025,Shamik Bava,qbains@gmail.com,Mumbai,Ka,Home,NETBANKING,3.0,30000.0,15.0,79891.0,Returned
+TXN100560,05-04-2025,Dhruv Sengupta,rajuindrajit@kapadia-sachdeva.com,Bangalore,Dl,Electronics,NETBANKING,4.0,30000.0,10.0,475.0,Cancelled
+,23-10-2025,Samaira Kamdar,pari65@gera.com,Pune,Ts,Home,UPI,1.0,6080.0,20.0,71519.0,Completed
+TXN100563,15-02-2025,Ranbir Hegde,indranil60@chatterjee.info,Pune,Dl,Apparel,CARD,4.0,30000.0,15.0,34208.0,Completed
+TXN100564,08-07-2025,Farhan Sundaram,hsampath@gmail.com,Pune,Mh,Electronics,COD,4.0,44973.0,0.0,81040.0,Completed
+TXN100565,31-12-2025,Lavanya Sathe,subramaniantiya@gmail.com,PUNE,Mh,Apparel,COD,3.0,25109.0,0.0,27049.0,Returned
+TXN100566,04-06-2025,Hiran Wason,aarush82@gmail.com,Pune,Dl,Electronics,COD,4.0,30000.0,0.0,336.0,Completed
+TXN100567,20-01-2024,Bhavin Ratta,mishtiramakrishnan@gmail.com,Bangalore,Mh,Electronics,CARD,3.0,30000.0,15.0,11498.0,Completed
+TXN100568,17-01-2025,Hiran Bedi,tripathianvi@bhardwaj-dhar.com,Pune,Ts,Apparel,NETBANKING,1.0,30000.0,20.0,38412.0,Completed
+,08-05-2025, Shamik Lad ,farhanbasu@chadha-shanker.com,Bangalore,,Home,CARD,1.0,30000.0,0.0,21657.0,Cancelled
+TXN100570,01-04-2024,Oorja Chakraborty,riya70@master.com,Pune,Ts,Home,netbanking,2.0,30000.0,12.0,2241.0,Cancelled
+TXN100571,08-09-2024,Pari Barman,mannat97@yahoo.com,Pune,Ka,Home,UPI,2.0,42865.0,20.0,62959.0,Completed
+TXN100572,27-02-2025,Miraan Cheema,hunarkamdar@kar.biz,Mumbai,Ka,Electronics,UPI,1.0,30000.0,12.0,2991.0,Cancelled
+TXN100573,31-01-2025,Dhanush Krishnamurthy,ghoseritvik@gmail.com,Bangalore,Mh,Electronics,NETBANKING,3.0,30000.0,0.0,262.0,Cancelled
+TXN100574,15-07-2024,Gokul Mander,aliashan@gmail.com, Pune ,Mh,Electronics,NETBANKING,3.0,30000.0,15.0,79933.0,Completed
+TXN100575,15-10-2025,Parinaaz Bhakta,routraunak@hotmail.com,Delhi,Ts,Apparel,CARD,1.0,13198.0,0.0,77591.0,Completed
+TXN100576,22-09-2024,Mohanlal Dixit,,Delhi,Dl,Electronics,UPI,1.0,30000.0,12.0,73915.0,Returned
+TXN100577,18-10-2025,Biju Guha,devanshlata@yahoo.com,Hyderabad,Dl,Apparel,NETBANKING,3.0,30000.0,15.0,47878.0,Completed
+TXN100578,18-02-2024,Dhanuk Balan,rasha44@vig.info,Mumbai,Dl,Electronics,NETBANKING,2.0,22435.0,20.0,1948.0,Completed
+TXN100579,12-09-2024,Myra Sane,vritika46@sant-gupta.info,Pune,Mh,Electronics,NETBANKING,4.0,53456.0,20.0,2838.0,Completed
+TXN100580,20-04-2024,Tanya Dalal,anikabanerjee@varty.biz,Hyderabad,Mh,Home,CARD,1.0,30000.0,0.0,82465.0,Completed
+TXN100581,03-03-2024,Uthkarsh Tailor,diya69@master.biz,Hyderabad, Mh ,Electronics,UPI,4.0,30000.0,20.0,82575.0,Completed
+TXN100583,20-04-2025,Diya Bath,mirayathaman@basak.org,Delhi,Mh,Home,UPI,4.0,30000.0,20.0,25728.0,Completed
+TXN100584,01-09-2025,Aarav Aurora,aarush58@gmail.com,Hyderabad,Mh,Electronics,COD,3.0,30000.0,12.0,81876.0,Completed
+TXN100586,12-01-2025,Dhanush Shere,chatterjeemadhup@atwal.com,,Mh,Electronics,CARD,1.0,54186.0,15.0,45564.0,Completed
+TXN100587,11-03-2024,Yasmin Keer,hegdeanika@gmail.com,Bangalore,Ka,Home,COD,1.0,30000.0,10.0,958.0,Completed
+TXN100590,22-07-2024,Riya Choudhary,lbutala@sankar.com,Pune,Mh,Home,CARD,2.0,13344.0,5.0,34813.0,Completed
+TXN100591,23-01-2025,Pihu Kadakia,darshit96@yahoo.com,Pune,Mh,Home,NETBANKING,2.0,30000.0,12.0,4416.0,Completed
+TXN100592,01-05-2024,Nitya Shenoy,tara09@mand-doshi.com,Hyderabad,Mh,Electronics,NETBANKING,3.0,30000.0,12.0,32553.0,Cancelled
+TXN100594,22-10-2025,Zoya Dasgupta,bhavindubey@hotmail.com,Delhi,Ka,Electronics,COD,3.0,30000.0,12.0,3981.0,Returned
+TXN100595,15-10-2025,Rati Banerjee,karhansh@yahoo.com,Pune,Mh,electronics,CARD,4.0,57068.0,15.0,2606.0,Returned
+TXN100596,08-08-2025,Purab Khatri,nitya93@sule.com,Pune,Ts,Electronics,CARD,1.0,30000.0,20.0,46581.0,Returned
+TXN100597,08-06-2025,Ojas Tandon,vaibhavmaster@iyengar-raja.net,Mumbai,Ka,Apparel,COD,4.0,30000.0,15.0,1571.0,Completed
+TXN100598,28-09-2024,Pari Tata,ojas83@gmail.com,Pune,Dl,Electronics,COD,2.0,6949.0,0.0,47716.0,Cancelled
+TXN100599,20-07-2024,Aaina Deo,trisharajagopalan@hotmail.com,Bangalore,Dl,Electronics,CARD,1.0,17613.0,10.0,2939.0,Returned
+TXN100601,14-12-2024,Aarav Sandhu,shray78@lata.com,PUNE,Ka,Apparel,CARD,4.0,29989.0,10.0,18712.0,Cancelled
+TXN100602,10-01-2024,Tiya Mangal,nkota@keer.com,Pune,Dl,Electronics,NETBANKING,4.0,30000.0,12.0,2554.0,Completed
+,04-08-2025,,dyalmiraan@chad.com,Pune,Dl,Apparel,NETBANKING,2.0,26100.0,20.0,1642.0,Completed
+TXN100604,02-12-2024,Reyansh Chakrabarti,jayeshsavant@gmail.com, Pune ,Mh,Electronics,UPI,1.0,12141.0,12.0,79584.0,Completed
+TXN100605,22-07-2024,Samarth Tripathi,indranil11@hotmail.com,Pune,Mh,Electronics,COD,1.0,30000.0,0.0,48819.0,Completed
+TXN100606,2024/11/30,Tarini Rout,bosevidur@hotmail.com,Pune,Mh,Electronics,NETBANKING,4.0,49202.0,15.0,27563.0,Cancelled
+TXN100607,18-03-2025,Mannat Chand,onkar08@yahoo.com,Pune,Ts,Home,CARD,1.0,30000.0,10.0,26937.0,Returned
+TXN100608,06-03-2024,Anay Rout,aaurora@hotmail.com,Pune,Ts,Home,NETBANKING,4.0,30823.0,12.0,2458.0,Cancelled
+TXN100609,18-12-2025,Jhanvi Keer,nmahal@gmail.com,Mumbai,Ts,Electronics,NETBANKING,2.0,30000.0,15.0,50918.0,Returned
+TXN100610,16-12-2025,Darshit Krishna,mamooty63@sathe-dugar.org,Hyderabad,Mh,Home,COD,1.0,46247.0,15.0,54407.0,Cancelled
+TXN100611,19-03-2024,Aarush Bali,sureshfateh@chahal.info,Hyderabad,Dl,Apparel,NETBANKING,2.0,17065.0,20.0,6350.0,Completed
+TXN100612,16-10-2025,Rhea Devi,neelofar15@dhaliwal-ratti.com,Mumbai,Dl,Apparel,,4.0,2975.0,10.0,1218.0,returned
+TXN100614,28-10-2024,Hrishita Divan,xseth@sami.info,Pune,Mh,,COD,2.0,30000.0,5.0,28899.0,Returned
+TXN100617,08-06-2025,Adah Sama,mohanlalkhatri@shan.org,Delhi,Mh,Electronics,NETBANKING,4.0,8417.0,5.0,3021.0,Completed
+TXN100618,16-01-2024,Divit Ranganathan,tsampath@yahoo.com,Mumbai,Mh,Apparel,CARD,1.0,30000.0,12.0,82277.0,Completed
+TXN100619,11-08-2024,Kavya Ravi,anay78@hotmail.com,Mumbai,Mh,Electronics,COD,1.0,30000.0,12.0,1188.0,Completed
+TXN100620,12-10-2025,Suhana Deshmukh,ikhosla@grewal-bhatnagar.biz,Hyderabad,Ka,Electronics,COD,1.0,30000.0,15.0,67481.0,Completed
+TXN100621,22-01-2024,Renee Gala,vritikadass@issac.com,Pune,Mh,Apparel,card,1.0,5702.0,5.0,4185.0,Completed
+TXN100622,04-06-2024,Baiju Chopra,ritvikdyal@gmail.com,Pune,Ts,Apparel,COD,2.0,30000.0,12.0,4366.0,Cancelled
+TXN100623,25-01-2024,Farhan Sastry,umang87@hotmail.com,Pune,Mh,Electronics,UPI,2.0,53023.0,20.0,4371.0,Completed
+TXN100625,03-06-2025,,biju64@cherian-subramaniam.info,Pune,Mh,Electronics,CARD,4.0,12062.0,10.0,4822.0,Completed
+TXN100626,05-10-2024,Tushar Wable,balayriaan@sachdeva.com,Pune,Ka,Apparel,CARD,4.0,30000.0,20.0,80374.0,Returned
+TXN100627,21-01-2024,Ryan Kumar,anvi73@yahoo.com,Pune,Dl,Electronics,CARD,3.0,30000.0,10.0,2420.0,Returned
+TXN100628,14-03-2024,Miraan Bala,drishyaissac@gmail.com,Pune,mh,Electronics,UPI,1.0,,15.0,3506.0,Cancelled
+,28-01-2025,Khushi Bobal,bainsnakul@hotmail.com,Delhi,Mh,Apparel,UPI,1.0,25719.0,5.0,2191.0,Returned
+TXN100630,12-10-2025,Hrishita Sankaran,samiha66@hotmail.com,Bangalore,Ka,Apparel,CARD,2.0,31808.0,10.0,-83200.0,Cancelled
+TXN100631,11-09-2025,Khushi Deo,sabharwalyakshit@yahoo.com,Pune,Mh,Electronics,UPI,1.0,51026.0,12.0,,Completed
+TXN100632,09-03-2025,Hunar Basu,chandrafaiyaz@ramachandran.biz,Bangalore,Dl,Apparel,COD,4.0,49813.0,0.0,4790.0,Completed
+TXN100633,02-10-2024,Gokul Dalal,pdatta@hotmail.com,Mumbai,Dl,Electronics,CARD,4.0,603.0,0.0,4400.0,Cancelled
+TXN100634,17-03-2025,Jiya Jayaraman,ehsaanrandhawa@raj.com,Bangalore,Mh,Electronics,NETBANKING,2.0,33439.0,15.0,74829.0,Completed
+TXN100635,01-03-2024,Rasha Mangat,sanazachariah@balay.com,Pune,Dl,Apparel,NETBANKING,1.0,7656.0,0.0,802.0,Completed
+TXN100638,11-18-2024,Mannat Shroff,qbehl@hotmail.com,Bangalore,Ka,Apparel,UPI,3.0,30000.0,0.0,3843.0,Completed
+TXN100639,27-01-2024,Myra Batta,zoya70@shroff-handa.org,Pune,Mh,Home,NETBANKING,1.0,30000.0,20.0,54649.0,Cancelled
+TXN100640,18-01-2024,purab kaul,jgulati@choudhary.com,Hyderabad,Dl,Apparel,CARD,1.0,30000.0,12.0,766.0,Returned
+TXN100641,02-05-2025,Khushi Datta,inaaya-87@gmail.com,Pune,Ka,Home,CARD,-2.0,57507.0,5.0,813.0,Returned
+TXN100642,21-06-2024,Nishith Saran,nbail@gmail.com,Mumbai,Ts,Electronics,CARD,2.0,11669.0,0.0,57502.0,Cancelled
+TXN100643,27-01-2025,Suhana Chander,smane@golla.com,Pune,Ka,Electronics,CARD,1.0,30000.0,0.0,44120.0,Cancelled
+TXN100644,21-01-2025,Vardaniya Tripathi,yashvidubey@viswanathan.com,Bangalore,Ka,Apparel, CARD ,2.0,17479.0,10.0,11992.0,Cancelled
+TXN100645,29-08-2025,Dhruv Krishna,damini61@choudhry.org,Pune,Ts,Home,CARD,3.0,25416.0,10.0,8611.0,Returned
+TXN100646, 09-03-2025 ,Shalv Swamy,oorja40@hotmail.com,Bangalore,Mh,Electronics,UPI,,30000.0,10.0,19466.0,Returned
+TXN100647,27-11-2025,Ayesha Magar,fatehraja@yahoo.com,Pune,Mh,Home,COD,1.0,45628.0,10.0,75731.0,Returned
+TXN100648,25-10-2024,Aaryahi Das,gmalhotra@yahoo.com,Hyderabad,Dl,Electronics,CARD,2.0,46401.0,5.0,3309.0,Completed
+TXN100649,23-01-2024,Kartik Ghose,samiha56@yahoo.com,Bangalore,Ka,Home,NETBANKING,4.0,30000.0,10.0,4589.0,Completed
+TXN100650,,Riaan Srinivasan,nirvigole@gmail.com,Hyderabad,Mh,Home,NETBANKING,2.0,38324.0,15.0,63734.0,Completed
+TXN100651,11-08-2024,Samar Chander,krishnamurthyhansh@virk.net,Bangalore,Mh,Home,UPI,2.0,30000.0,12.0,22549.0,Cancelled
+TXN100653,05-12-2025,Navya Kamdar,boasenirvaan@yahoo.com,Bangalore,Ka,,NETBANKING,4.0,30000.0,10.0,2020.0,Completed
+TXN100654,04-05-2024,Pihu Dhar,gtiwari@ahuja-mand.com,,Mh,Electronics,NETBANKING,3.0,45964.0,20.0,3245.0,Returned
+TXN100656,05-11-2025,Vihaan Aurora,aniruddhchakraborty@dada.net,Delhi,Mh,,NETBANKING,3.0,8563.0,5.0,75877.0,Completed
+TXN100657,29-07-2025,Nayantara Talwar,thakurkavya@yahoo.com,Pune,Mh,Home,COD,1.0,30000.0,12.0,2134.0,Completed
+TXN100658,,Dhanuk Ramesh,charvikala@keer-karpe.com,Delhi,Ka,Electronics,NETBANKING,3.0,30000.0,20.0,71044.0,Completed
+TXN100659,09-11-2025,Shayak Banik,biyengar@gmail.com,Pune,Mh,Home,CARD,2.0,39962.0,20.0,47563.0,Returned
+TXN100660,17-03-2024,Sahil Krish,renee61@bal.biz,Bangalore,Mh,Apparel,NETBANKING,1.0,30000.0,12.0,19275.0,Completed
+TXN100661,06-10-2025,Nishith Doctor,hsankar@brar-mani.com,Bangalore,Mh,,CARD,4.0,54342.0,10.0,57336.0,Completed
+TXN100662,20-03-2024,Vardaniya Gade,aradhyabasak@kanda.info,Bangalore,, Apparel ,UPI,3.0,42454.0,10.0,44214.0,Completed
+TXN100665,04-12-2025,Onkar Kamdar,kalekartik@doctor.com,Pune,Mh,Apparel,COD,1.0,30000.0,12.0,3526.0,Completed
+TXN100666,25-03-2025,Yakshit Bajwa,samarth79@gmail.com,Delhi,Dl,Home,NETBANKING,1.0,47585.0,10.0,,Returned
+TXN100667,16-11-2024,Aarav Bhavsar,dhanush97@gmail.com,Pune,Mh,Electronics,CARD,1.0,4262.0,12.0,4639.0,Completed
+TXN100668,10-03-2025,Shayak Chawla,shanaya58@yahoo.com,Pune,Ka,Apparel,UPI,4.0,1410.0,12.0,3581.0,Completed
+ TXN100669 ,08-11-2025,Shlok Dugar,kanavsachar@hotmail.com,Delhi,Ts,Electronics,NETBANKING,2.0,44705.0,5.0,10346.0,Cancelled
+TXN100670,22-02-2024,Armaan Lad,ravalaarush@hotmail.com,Pune,Mh,Home,CARD,1.0,56256.0,10.0,4057.0,Cancelled
+TXN100674,25-03-2025,Jivin Borah,ira69@gmail.com, Pune ,Dl,Apparel,UPI,3.0,58406.0,0.0,25346.0,Completed
+TXN100675,08-02-2025,Yakshit Toor,piya73@gmail.com,Pune,Mh,Electronics,NETBANKING,3.0,30000.0,15.0,72605.0,Cancelled
+TXN100676,13-02-2025,Shayak Gera,sdube@gmail.com,,Ka,Electronics,UPI,1.0,52451.0,5.0,20887.0,Completed
+TXN100677,23-02-2024,Sara Shah,arhaanshan@hotmail.com,Delhi,Mh,Apparel,NETBANKING,3.0,30000.0,0.0,,Completed
+TXN100679,22-08-2024,,kismatchad@hotmail.com,Pune,Mh,Electronics,NETBANKING,-1.0,40900.0,0.0,3215.0,Cancelled
+TXN100680,17-12-2025,Vivaan Toor, aaryahicontractor@shukla.com ,Pune,Ka,Apparel,UPI,1.0,28488.0,10.0,2305.0,Cancelled
+TXN100681,25-12-2024,Ritvik Johal,hchopra@gmail.com,Pune,Mh,Electronics,UPI,1.0,30000.0,5.0,3967.0,Completed
+TXN100682,17-03-2025,Mahika Baria,joshivaibhav@lal.com,Pune,Dl,Home,UPI,1.0,44340.0,12.0,1167.0,Cancelled
+TXN100683,05-01-2025,Rasha Ahluwalia,ayesha29@tara-thaker.org,Delhi, Dl ,Electronics,COD,2.0,30000.0,0.0,14441.0,Completed
+TXN100684,23-08-2025,Yashvi Suri,hvasa@savant-bhasin.info,Hyderabad,Mh,Electronics,NETBANKING,1.0,30000.0,10.0,62654.0,Completed
+TXN100685,10-05-2024,Ayesha Thakur,bhandariazad@yahoo.com,Pune,Ts,Home,COD,4.0,41778.0,15.0,4055.0,Completed
+TXN100686,19-06-2024,Rati Krishna,keernayantara@hotmail.com,Pune,Dl,Electronics,UPI,2.0,30000.0,15.0,70291.0,Completed
+TXN100687,24-03-2025,Zeeshan Chaudhry,saksham18@hotmail.com,Hyderabad,Ka,Apparel,COD,2.0,12562.0,,75459.0,Returned
+TXN100688,30-05-2025,Jhanvi Vyas,psharaf@hotmail.com,Pune,Mh,Home,COD,1.0,8305.0,5.0,6478.0,Cancelled
+TXN100689,10-02-2024,Mamooty Krishna,ldhar@gmail.com,Pune,Mh,Home,UPI,2.0,54463.0,20.0,111.0,Cancelled
+TXN100690,28-11-2024,Aniruddh Buch,obrar@yahoo.com,Delhi,Dl,Electronics,NETBANKING,1.0,30000.0,0.0,185.0,Completed
+txn100691,13-10-2024,Zaina Ghose,pihu49@maharaj-mangal.com,Delhi,Ts,Electronics, NETBANKING ,3.0,57518.0,15.0,2756.0,Completed
+TXN100692,18-08-2025,Kartik Devan,armaanbal@gmail.com,Mumbai,Mh,Apparel,CARD,,24659.0,15.0,12780.0,Returned
+TXN100693,08-07-2024,Miraan Hora,gokulcomar@khatri-batra.info,Delhi,Ka,Electronics,COD,1.0,20826.0,5.0,52168.0,Completed
+TXN100694,14-03-2024,Fateh Mahajan,elayohannan@bhatti.com,Bangalore,Ka,Electronics,CARD,1.0,40037.0,15.0,50830.0,Completed
+TXN100695,21-10-2025,Sara Mane,sawhneyivan@hotmail.com,Hyderabad,Mh,Home,CARD,1.0,1384.0,0.0,71589.0,Completed
+TXN100696,22-05-2024,Sana Devan,,Mumbai,Mh,HOME,COD,4.0,10626.0,0.0,71741.0,Completed
+TXN100697,15-02-2024,Anahita Shenoy,umangvarghese@gmail.com,Delhi,Ka,Electronics,UPI,2.0,2072.0,15.0,1307.0,Cancelled
+TXN100698,19-08-2024,Indrajit Shetty,tiwarishray@shah-bose.com,Bangalore,Mh,Apparel,CARD,1.0,,10.0,724.0,Completed
+TXN100699,04-01-2025,Zain Zacharia,shankervedika@apte.biz,Pune,TS,Electronics,CARD,4.0,30000.0,20.0,24271.0,Cancelled
+TXN100700,01-10-2025,Biju Chaudhry,adirasur@yahoo.com,Pune,Dl,Apparel,COD,0.0,53631.0,0.0,1300.0,Completed
+TXN100701,03-02-2025,Kimaya Balakrishnan,shanayataneja@dave-lalla.org,Mumbai,Mh,Electronics,NETBANKING,3.0,9980.0,10.0,1589.0,Cancelled
+TXN100702,22-11-2024,Samarth Kanda,kvenkataraman@batra-kuruvilla.org,Mumbai,Ts,Home,CARD,2.0,30000.0,20.0,4513.0,Completed
+TXN100703,28-01-2025,Rasha Shukla,arnavbhagat@yahoo.com,Delhi,Ts,Electronics,UPI,2.0,24204.0,5.0,3068.0,Completed
+TXN100704,22-04-2024,Nishith Jayaraman,wbhat@hotmail.com,Hyderabad,Mh,Home,NETBANKING,2.0,30000.0,5.0,28121.0,Completed
+TXN100705,30-04-2024,Ira Grewal,lavanya58@dora-lanka.biz,Mumbai,Mh,Apparel,COD,1.0,46467.0,12.0,704.0,Completed
+TXN100706,31-01-2024,Vritika Hegde,arhaan71@hotmail.com,Pune,Mh,Electronics,NETBANKING,2.0,50662.0,15.0,4420.0,Returned
+TXN100707,25-02-2025,Gokul Bassi,sagarcharvi@magar-srivastava.com,Bangalore,Mh,Home,UPI,2.0,4432.0,20.0,23251.0,Completed
+TXN100708,09-02-2025,Samaira Kar,stuvanwable@konda.com,Mumbai,Ts,Home,COD,2.0,28265.0,10.0,4372.0,Completed
+TXN100711,12-11-2024,Anya Swamy,dbuch@bumb-dara.net,Pune,Mh,Home,UPI,1.0,37514.0,20.0,63913.0,Cancelled
+TXN100713,21-02-2025,Aarna Walia,jivikavyas@dhar.com,Delhi,Mh,Electronics,NETBANKING,4.0,38927.0,10.0,1341.0,Completed
+TXN100714,02-10-2025,Ivana Rao,srajagopalan@yahoo.com,Pune,Mh,Electronics,COD,4.0,51968.0,10.0,3051.0,Completed
+TXN100715,30-12-2025,Mahika Dixit,,Pune,Ts,Electronics,CARD,1.0,30000.0,0.0,1268.0,Completed
+TXN100716,2025/05/25,Oorja Edwin,hbhandari@rattan-ranganathan.org,Pune,Mh,Electronics,COD,1.0,30000.0,0.0,1567.0,Cancelled
+TXN100717,29-04-2025,Aaryahi Verma,sarakale@barad.info,Mumbai,Mh,Electronics,NETBANKING,,30000.0,15.0,1156.0,Cancelled
+TXN100718,08-06-2025,Onkar Kadakia,bandimehul@hotmail.com,Pune,Mh,Apparel,NETBANKING,3.0,58001.0,20.0,84892.0,Completed
+TXN100719,07-06-2024,Heer Chadha,urastogi@venkataraman.com,Pune,Ts,Apparel,UPI,2.0,30000.0,12.0,2958.0,Returned
+TXN100720,19-10-2025,ARHAAN MAHARAJ,riaan52@yahoo.com,pune, Mh ,,UPI,4.0,30000.0,5.0,53128.0,Cancelled
+TXN100721,16-12-2024,Charvi Singhal,gopalkavya@goyal.biz,Bangalore,Ka,Electronics,COD,4.0,3008.0,15.0,1848.0,Completed
+TXN100723,26-03-2024,Anvi Kapur, ehsaan79@yahoo.com ,Pune,Dl,,NETBANKING,1.0,30000.0,5.0,857.0,Cancelled
+TXN100724,31-10-2024,Rania Chowdhury,wbrahmbhatt@hotmail.com,Mumbai,Ka,Apparel,CARD,4.0,30000.0,0.0,74019.0,Completed
+TXN100725,14-11-2025,Rohan Bajaj,tanya39@sangha.com,Bangalore,Dl,Electronics,CARD,4.0,30000.0,10.0,3429.0,COMPLETED
+TXN100726,06-04-2025,Madhup Sahota,anay89@dave.com,Bangalore,Ka,Electronics,UPI,2.0,49370.0,15.0,1460.0,Completed
+TXN100727,22-12-2024,Ayesha Ram,kavyachandra@yahoo.com,Bangalore,Ts,Electronics,COD,3.0,30000.0,10.0,1121.0,
+TXN100728,27-02-2025,Kartik Amble,prishachokshi@hotmail.com,Delhi,Ka,Home,UPI,2.0,30000.0,10.0,23686.0,Returned
+TXN100729,25-01-2025,Jayan Goda,shereshanaya@batta.biz,Bangalore,Ka,Home,UPI,1.0,53318.0,0.0,234.0,Completed
+TXN100730,23-05-2025,Zain Baral,vedikabajwa@yahoo.com,Delhi,Mh,Apparel,UPI,3.0,30000.0,5.0,3824.0,Completed
+TXN100731,19-07-2024,Sana Dave,dewanpiya@sarma-karnik.biz,Pune,Ka,Apparel,NETBANKING,1.0,25052.0,20.0,2292.0,Cancelled
+TXN100733,08-08-2025,Lakshay Bhandari,hboase@yahoo.com,Mumbai,Mh,Apparel,UPI,,28621.0,12.0,1523.0,Cancelled
+TXN100734,13-06-2025,Devansh Bora,zshankar@choudhry-lala.info,Bangalore,Mh,Electronics,NETBANKING,3.0,55375.0,10.0,27207.0,Completed
+TXN100736,2025/10/30,Kashvi Bail,nehmat18@gmail.com,Delhi,Mh,Apparel,COD,1.0,18520.0,5.0,82739.0,Completed
+TXN100737,15-04-2025,Vritika Thakkar,zeeshan30@gmail.com,Pune,Dl,Home,CARD,1.0,30000.0,10.0,27759.0,Returned
+TXN100738,23-01-2024,Stuvan Ghose,krishsinha@gulati-jani.com,Bangalore,Mh,Electronics,NETBANKING,4.0,30000.0,12.0,59597.0,
+TXN100739,11-01-2024,Divij Kari,keyatata@sachdeva.com,Bangalore,Ts,Electronics,UPI,3.0,30000.0,20.0,79142.0,Completed
+TXN100740,18-06-2025,Vritika Venkatesh,harifateh@bawa-chhabra.com,Pune,Ts,Electronics,UPI,1.0,34037.0,5.0,48326.0,Completed
+TXN100742,22-03-2025,Siya Gala,hkapadia@kalla-lall.biz,Pune,Dl,Electronics,CARD,3.0,26244.0,20.0,77515.0,Completed
+TXN100743,14-05-2025,Tushar Ravi,duttakashvi@hotmail.com,Delhi,Dl,Home,UPI,1.0,30000.0,5.0,2991.0,Completed
+TXN100745,15-03-2025,Darshit Raj,suhanaswaminathan@dutta.com,Pune,Mh,Home,COD,2.0,30000.0,0.0,1762.0,Cancelled
+TXN100746, 06-08-2024 ,Hrishita Date,romillanka@barad.org,Pune,Ts,Electronics,NETBANKING,3.0,39939.0,20.0,943.0,Completed
+TXN100747,10-08-2025,Tejas Banik,ishitabanerjee@mander.com,Hyderabad,Ka,Home,COD,2.0,13418.0,15.0,483.0,Returned
+TXN100748,02-05-2024,Hridaan Kashyap,cheemaindrajit@yahoo.com,Pune,Ts,Apparel,CARD,0.0,30000.0,0.0,84866.0,Returned
+TXN100749,18-10-2024,Misha Tailor,solankihrishita@tailor-manne.net,Pune,Ts,Electronics,COD,1.0,30000.0,0.0,2565.0,Cancelled
+TXN100750,20/12/2024,Ranbir Lad,wadhwaurvi@chander-wable.com,Pune,Ka,Electronics,NETBANKING,3.0,30000.0,15.0,1094.0,Completed
+TXN100751,30-01-2024,Aarna Hora,badalsamaira@hotmail.com,Pune,Mh,Home,NETBANKING,2.0,11653.0,5.0,48849.0,Completed
+TXN100753,09-05-2024,Arhaan Comar,cherianadah@andra-loke.org,Delhi,Ka,Apparel,UPI,1.0,35076.0,0.0,4114.0,Cancelled
+, 09-05-2025 ,Aarav Basu,sarinarnav@yahoo.com,Pune,Mh,Home,CARD,2.0,,0.0,65328.0,Completed
+TXN100755,17-11-2025,Anvi Agarwal,kanavbansal@dara-devi.biz,Pune,Ka,Electronics,COD,2.0,30000.0,10.0,60009.0,Completed
+TXN100756,12-08-2024,Trisha Chandra,dhanuk32@hotmail.com,Mumbai,Ts,Electronics,NETBANKING,2.0,30000.0,15.0,22021.0,Completed
+TXN100757,17-04-2025,Madhup Chopra,tsani@gmail.com, Pune ,Mh,Apparel,CARD,3.0,30000.0,12.0,3808.0,Cancelled
+TXN100759,20-02-2024,Raghav Kanda,samar38@gmail.com,Mumbai,Mh,Home,CARD,4.0,30000.0,20.0,4143.0,Completed
+TXN100761,19-08-2024,Samar Jain,vaibhavmani@saini.com,Mumbai,Ka,Apparel,UPI,,30000.0,15.0,27462.0,Cancelled
+TXN100762,14-10-2025,Zoya Dass,emir77@srinivas.biz,Bangalore,Mh,Electronics,CARD,,30000.0,12.0,40519.0,Cancelled
+TXN100763,28-11-2025,Jivika Johal,dhillonanya@das.com,Mumbai,Mh,Electronics,NETBANKING,4.0,22392.0,5.0,35081.0,Completed
+TXN100764,31-08-2025,Amani Dara,xsule@shah-kari.com,Pune,Ka,,NETBANKING,1.0,3460.0,20.0,89635.0,Completed
+TXN100766,14-01-2024,Tanya Sachar,gokulgoswami@sastry-issac.org,Pune,Ts,Apparel,UPI,3.0,45443.0,5.0,54281.0,Cancelled
+TXN100768,28-09-2024,Farhan Singhal,lchowdhury@yahoo.com,Pune,Ka,Apparel,COD,3.0,12989.0,20.0,68667.0,Returned
+TXN100769,10-04-2025,Stuvan Sagar,manicharvi@yahoo.com,Pune,Dl,Electronics,UPI,4.0,45426.0,15.0,1330.0,Completed
+TXN100772,22-08-2025,Nishith Dixit, nkari@yahoo.com ,Pune,Ka,HOME,CARD,4.0,30000.0,0.0,2574.0,Completed
+TXN100773,31/07/2025,Azad Behl,piyashenoy@hotmail.com,Hyderabad,Ts,Electronics,CARD,3.0,30000.0,20.0,2566.0,Completed
+TXN100774,31-10-2024,Ishita Raju,ramanamani@hotmail.com,Delhi,Mh,Apparel,NETBANKING,1.0,30000.0,12.0,4227.0,Returned
+TXN100775,28-12-2024,Biju Bora,kiaanbhalla@contractor.biz,Mumbai,Ka,Electronics,UPI,4.0,6295.0,20.0,2087.0,Completed
+TXN100776,27-09-2025,Shlok Dutta,purabgandhi@yahoo.com,,Mh,Apparel,CARD,4.0,44414.0,15.0,68396.0,Completed
+TXN100777,,Raghav De,shaanrao@raja.com,Pune,Dl,Electronics,COD,1.0,30000.0,0.0,16417.0,Completed
+TXN100778,12-06-2025,Mishti Chakraborty,tsingh@bhasin-golla.biz,Mumbai,Mh,Electronics,CARD,3.0,30000.0,12.0,1345.0,Completed
+TXN100780,04-05-2024,Tanya Shere,ianand@hotmail.com,Pune,Mh,Home,NETBANKING,1.0,30000.0,5.0,83887.0,Completed
+TXN100781,04-11-2025,NISHITH WABLE,sarabhatia@yahoo.com,Bangalore,Ts,Electronics,NETBANKING,4.0,30000.0,12.0,4923.0,Cancelled
+TXN100782,14-11-2025,Anvi Sastry,hunardey@yahoo.com,Hyderabad,Mh,Apparel,NETBANKING,4.0,10210.0,10.0,,Completed
+TXN100783,17/08/2025,neelofar rajagopalan,bawaumang@bava.biz,Bangalore,Ts,Apparel,UPI,3.0,30000.0,12.0,60576.0,Completed
+TXN100784,01-01-2025,Sumer Varghese,lakshit40@johal.org,Pune,Dl,Apparel,UPI,2.0,43486.0,10.0,4713.0,Returned
+TXN100785,23-05-2024,Aayush Karan,fshanker@sanghvi.com,Pune,Ka,Electronics,NETBANKING,4.0,31416.0,20.0,4404.0,Completed
+TXN100786,15-12-2025,Nirvi Master,ryantandon@hotmail.com,Pune,Ts,Apparel,UPI,1.0,2434.0,5.0,970.0,Returned
+TXN100787,27-11-2024,Vardaniya Goel,VASAINDRAJIT@GMAIL.COM,Hyderabad,Mh,Electronics,CARD,4.0,30000.0,0.0,,Completed
+TXN100788,15-03-2024,Kavya Vala,shanaya32@hotmail.com,Bangalore,Mh, Electronics ,COD,,30000.0,15.0,17960.0,Completed
+TXN100789,15-09-2024,Jayan Desai,charvi36@yahoo.com,Pune,Mh,Electronics,NETBANKING,1.0,53497.0,0.0,76798.0,Completed
+TXN100790,04-02-2024,Taimur Gill,myra76@badal.net,Pune,Ka,Electronics,COD,2.0,30000.0,5.0,4772.0,Cancelled
+TXN100791,31-12-2024,Ahana  Gaba,psubramaniam@gmail.com,Pune,Mh,Apparel,NETBANKING,4.0,57776.0,,1141.0,Completed
+,17-03-2024,Priyansh Keer,mahika01@ray.info,,Ts,Home,NETBANKING,1.0,4212.0,20.0,62232.0,Completed
+TXN100794,12-12-2024,Pari Luthra,riaanramaswamy@iyengar.com,Hyderabad,Mh, Electronics ,CARD,1.0,30000.0,12.0,2030.0,Completed
+TXN100795,31-07-2025,Aradhya Dhaliwal,faiyaz17@gmail.com, Hyderabad ,Mh,Home,UPI,4.0,39700.0,20.0,,Completed
+TXN100798,22-09-2025,Badal Goyal,anvisharma@bala-sethi.com,Pune,Dl,Apparel,UPI,2.0,15706.0,20.0,1960.0, Completed 
+TXN100799,16-01-2024,Vidur Bains,bhattiadira@hotmail.com,Pune,Mh,Electronics,CARD,4.0,30000.0,0.0,41673.0,Cancelled
+TXN100800,12-05-2024,Uthkarsh Tata,psengupta@yahoo.com,Pune,Mh,Electronics,COD,1.0,30000.0,12.0,1904.0,CANCELLED
+TXN100801,10-01-2025,Kaira Karnik,divanpari@gmail.com,Bangalore,Mh,Home,COD,1.0,33493.0,0.0,3465.0,Cancelled
+TXN100802,21-03-2024,Mahika Rajan,hrishita27@hotmail.com,Delhi,Mh,Home,CARD,1.0,24904.0,0.0,,Completed
+TXN100804,28-01-2025,Eshani Sarma,nitya57@hotmail.com,Mumbai,Mh,apparel,UPI,3.0,30000.0,0.0,2854.0,Completed
+TXN100805,29-01-2024,Khushi Varkey,wsabharwal@gmail.com,Mumbai,Ka,Electronics,UPI,1.0,30000.0,20.0,3572.0,Completed
+TXN100806,25-01-2025,Shalv Dutta,,Pune,Mh,Electronics,COD,3.0,6105.0,20.0,2865.0,Completed
+txn100807,22-09-2025,Elakshi Shah,hansh81@sami.com,Pune,,Electronics,UPI,3.0,30000.0,10.0,3735.0,Completed
+TXN100809,27-03-2025,Arnav Bail,vartyprerak@shankar.net,Pune,Dl,Apparel,CARD,2.0,41809.0,5.0,81495.0,Completed
+TXN100811,07-07-2025, Vardaniya Kuruvilla ,pchaudhary@gmail.com,Pune,Mh,Electronics,NETBANKING,1.0,33991.0,5.0,2768.0,Returned
+TXN100812,14-03-2024,Kartik Chaudry,dishanirana@kant.net,Pune,Mh,Home,COD,3.0,30000.0,15.0,39043.0,Cancelled
+TXN100813,15-02-2024,Advika Dubey,mranganathan@khalsa.com,Delhi,Mh,Electronics,CARD,3.0,30000.0,5.0,50155.0,Completed
+TXN100814,,Biju Sheth,adah08@swamy.net,Pune,Mh,Apparel,UPI,1.0,52811.0,20.0,4396.0,Cancelled
+TXN100815,02-10-2024,Nakul Rattan,isani@hotmail.com,Pune,Dl,Electronics,COD,2.0,30000.0,12.0,2074.0,Returned
+TXN100816,05-01-2025,Krish Ramaswamy,rhea74@yahoo.com,Pune,Dl,Apparel,CARD,4.0,30000.0,5.0,75124.0,Returned
+TXN100817,21-11-2025,Samaira Deep,advik35@sathe-varkey.com,Pune,Dl,Home,COD,1.0,30000.0,15.0,1315.0,Completed
+TXN100819,11-06-2025,Indrans Barad,zbakshi@gmail.com,Mumbai,Dl,Electronics,NETBANKING,1.0,30000.0,0.0,44646.0,Completed
+TXN100820,16-03-2024,Prisha Keer,magaryuvaan@shah.biz,Mumbai,Ka,Apparel,NETBANKING,3.0,30000.0,12.0,18143.0,Completed
+TXN100821,08-01-2024,Indranil Dhaliwal,sanghaaayush@yahoo.com,Bangalore,Ka,Apparel,COD,4.0,30000.0,0.0,2535.0,Cancelled
+TXN100822,19/02/2024,Mannat Rajan,pihusandhu@hotmail.com,Delhi,Ts,APPAREL,COD,3.0,30000.0,5.0,19269.0,Returned
+TXN100823,15-06-2025,Mamooty Sem,wdani@yahoo.com,Pune,Mh,Home,COD,2.0,,10.0,64284.0,Completed
+TXN100824,22-10-2024,Miraya Krishna,shenoyrati@gmail.com,Delhi,Mh,Electronics,COD,2.0,6789.0,20.0,67176.0,Completed
+TXN100825,2025/06/07,Himmat Sidhu,nakulbath@yahoo.com,Mumbai,Mh,Home,CARD,3.0,30000.0,12.0,58804.0,Returned
+TXN100826,29-10-2024,Seher Gola,ishaanamble@gmail.com,Hyderabad,Mh,Apparel,NETBANKING,4.0,17739.0,5.0,1054.0,Completed
+TXN100827,15-08-2024,Ranbir Suresh,jivika78@hotmail.com,Delhi,dl,Home,NETBANKING,1.0,44545.0,12.0,414.0,Completed
+TXN100828,23-12-2025,Kimaya Barad,mishtibawa@rajan-venkataraman.com,Hyderabad, Ts ,Electronics,UPI,2.0,30000.0,5.0,,Returned
+TXN100829,04-06-2024,Advika Raja,hgoel@gmail.com,Mumbai,Dl,Electronics,CARD,1.0,34336.0,0.0,651.0,Completed
+TXN100830,28-12-2025,Jhanvi Varghese,nirvibatra@cheema.com,Pune,Ts,Apparel,CARD,3.0,32234.0,10.0,2493.0,Returned
+TXN100831,07-10-2025,Samar Shah,mishtithakur@mammen.com,Mumbai,Dl,Electronics,CARD,1.0,30000.0,15.0,59111.0,Returned
+TXN100832,28-04-2024,Divit Baria,vanya96@yahoo.com,Bangalore,Mh,Home,NETBANKING,2.0,-30000.0,15.0,79281.0,Completed
+TXN100833,24-10-2024,Aaryahi Reddy,wallakabir@kapur-handa.com,Hyderabad,Ka,Electronics,COD,3.0,30000.0,0.0,3720.0,
+TXN100834,09-23-2024,Vardaniya Iyer,advika64@hotmail.com,Bangalore,Mh,Home,UPI,3.0,30000.0,5.0,75539.0,Completed
+TXN100835,20-09-2025,Ehsaan Jain,akarshjain@dutta.info,Delhi,Mh,Electronics,NETBANKING,1.0,30000.0,10.0,72968.0,Completed
+TXN100836,05-01-2025,Adah Sundaram,kabirtara@yahoo.com,Hyderabad,TS,Apparel,CARD,3.0,53013.0,10.0,43950.0,Completed
+TXN100838,05-10-2024, Mehul Vyas ,kashvibandi@gmail.com,Mumbai,Ka,ELECTRONICS,COD,1.0,5515.0,20.0,54944.0,Completed
+TXN100839,07-04-2024,Hunar Varkey,csachdeva@som.info,Pune,Ts,home,COD,4.0,34077.0,10.0,36420.0,completed
+TXN100840,27-09-2024,Anaya Baral,aliaviswanathan@yahoo.com,Mumbai,Dl,Apparel,UPI,2.0,30000.0,15.0,37779.0,Returned
+,18-01-2024,Lavanya Bhatt,takadira@gmail.com,Pune,Ts,Electronics,NETBANKING,2.0,-38371.0,15.0,3762.0,Returned
+TXN100842,2025/07/30,Rasha Ram,tgopal@borra.com,Pune,Mh,Electronics,CARD,2.0,30000.0,20.0,33263.0,RETURNED
+TXN100843,23-09-2025,Pranay Sampath,duttishaan@kade.com,Hyderabad,Ts,electronics,UPI,4.0,30000.0,10.0,44785.0,Cancelled
+TXN100844,06-12-2025,Fateh Ranganathan,balannehmat@wason-sule.org,Pune,Dl,Electronics,NETBANKING,1.0,30000.0,12.0,2736.0,Returned
+TXN100845,10-06-2025,Mamooty Talwar,vasaivan@kumer.com,Bangalore,Mh,Electronics,NETBANKING,1.0,25120.0,0.0,21745.0,Completed
+TXN100846,21-07-2024,Dharmajan Ravel,fwali@ratti-hayre.com,Pune,Ka,Apparel,CARD,1.0,32428.0,12.0,3525.0,Completed
+TXN100847,30-10-2024,Tiya Sen,stuvan63@hotmail.com,Bangalore,Dl,Home,COD,1.0,43112.0,5.0,38536.0,Cancelled
+TXN100848,15-06-2025,Divyansh Halder,waglezaina@hotmail.com,Pune,Dl,Electronics,CARD,,,0.0,42140.0,Completed
+TXN100849,26-04-2025,Navya Sehgal,ehsaan35@yahoo.com,Pune,Mh,Electronics,UPI,1.0,30000.0,0.0,8509.0,Completed
+TXN100850,24-12-2024,Kiaan Agarwal,voraprisha@chandra.info,Pune,Mh,Electronics, COD ,3.0,30000.0,20.0,3108.0,Cancelled
+TXN100851,28-07-2025,Neelofar Ram,dugaradah@hotmail.com,Pune,Ts,Electronics,UPI,2.0,18849.0,10.0,74380.0,Returned
+TXN100852,04-12-2024,Aaryahi Khatri,hiranbalakrishnan@bal.org,Delhi,Dl,Apparel,CARD,2.0,675.0,5.0,12471.0,Completed
+TXN100853,01-05-2025,Manjari Chad,farhandeo@yahoo.com,Pune,Mh,Apparel,NETBANKING,4.0,30000.0,20.0,2072.0,Returned
+TXN100854,29-01-2025,Miraan Sanghvi,,Hyderabad,Ts,Home,UPI,1.0,55693.0,5.0,83569.0,Returned
+TXN100855,27-07-2025,Jayesh Ramesh,suhana88@gmail.com,Pune,Mh,Apparel,COD,2.0,30000.0,15.0,2934.0,Completed
+TXN100856,23-09-2025,SAKSHAM KOHLI,fatehkhatri@mammen.com,Pune,Ka,Home,CARD,1.0,30000.0,10.0,69444.0,Cancelled
+TXN100857,02-12-2024,Mamooty Mandal,framaswamy@hotmail.com,Pune,Ts,Electronics,COD,1.0,30000.0,12.0,63248.0,Cancelled
+TXN100858,07-10-2024,Vardaniya Sandhu,mohanlal00@yahoo.com,Hyderabad,Mh,Apparel,NETBANKING,4.0,30000.0,12.0,85375.0,Completed
+TXN100860,11-07-2025,Alia Swamy,sehgalpihu@hotmail.com,Bangalore,Ts,Electronics,COD,3.0,59334.0,20.0,48505.0,Returned
+TXN100861,02-03-2025,Divyansh Lal,samiha55@hotmail.com,Pune,mh,Electronics,COD,1.0,30000.0,0.0,1727.0,Completed
+txn100862,12-10-2025,Sana Sinha,framaswamy@hotmail.com,Pune,Dl,Home,COD,1.0,30000.0,20.0,4738.0,Completed
+TXN100863,29-04-2024,Shlok Basu,aarush55@golla-dar.org,Pune,Mh,Home,UPI,2.0,52190.0,5.0,3168.0,Completed
+TXN100864,09-09-2024,Mamooty Amble,bailamira@yahoo.com,Hyderabad,Mh,Electronics,COD,1.0,30000.0,5.0,1250.0,Returned
+TXN100865,19-08-2024,Riya Mammen,bhaktaurvi@hotmail.com,Pune,Mh,Home,COD,4.0,17837.0,15.0,4840.0,Cancelled
+TXN100866,19-10-2025,Anahi Shanker,mahalsahil@yahoo.com,Bangalore,Mh,Electronics,NETBANKING,2.0,35755.0,12.0,2941.0,Completed
+TXN100867,16-12-2024,Abram Chopra,singhaltarini@desai-chad.com,Hyderabad,Dl,Electronics,CARD,3.0,30000.0,10.0,4621.0,Returned
+TXN100868,23-05-2024,Amira Chakrabarti,vramanathan@yahoo.com,Delhi,Ka,Electronics,COD,1.0,30000.0,0.0,3552.0,Cancelled
+TXN100870,29-04-2025,Jivin Chokshi,bchauhan@yahoo.com,Pune,Ts,Home,NETBANKING,4.0,20172.0,5.0,983.0,Returned
+TXN100871,02-10-2024,Azad Madan,divit81@yahoo.com,Pune,Mh,Electronics,COD,1.0,46219.0,20.0,1164.0,
+TXN100872,2024/02/04,Mishti Babu,ishaan42@doshi-kari.org,Hyderabad,Dl,Apparel,NETBANKING,2.0,30685.0,12.0,19831.0,CANCELLED
+TXN100873,10-11-2024,Biju Dayal,sdas@hotmail.com,Pune,Ka,Electronics,CARD,2.0,,0.0,1405.0,Completed
+TXN100874,27-04-2025,Dhanush Sama,xbhat@basu-kara.com,Pune,Ka,Apparel,NETBANKING,2.0,50507.0,15.0,17343.0,Returned
+TXN100875,30-11-2024,Riaan Ghosh,sjhaveri@hotmail.com,Bangalore,Ka,Apparel,UPI,3.0,32501.0,5.0,80260.0,Cancelled
+TXN100876,05-01-2025,NIRVAAN GULATI,lwarrior@hotmail.com,Delhi,Ts,Apparel,UPI,2.0,30000.0,5.0,1830.0,Returned
+TXN100877,05-04-2024,Tarini Bali,chhabraadah@hotmail.com,Mumbai,Mh,Home,COD,4.0,30000.0,0.0,34712.0,Completed
+TXN100878,11-02-2025,Oorja Sachar,chackoamira@gmail.com,Mumbai,Mh,Home,UPI,4.0,53161.0,5.0,1154.0,Returned
+TXN100879,12-01-2024,Kavya Rastogi,krishhansh@yahoo.com,Mumbai,Ka,Electronics,COD,4.0,17450.0,20.0,4212.0,Returned
+TXN100880,30-12-2025,Tanya Datta,gillvivaan@korpal.info,Pune,Mh,Electronics,NETBANKING,1.0,30000.0,12.0,,Cancelled
+TXN100881,25-12-2025,Manikya Mand,ojas93@yahoo.com,Hyderabad,Ts,Apparel,NETBANKING,1.0,30000.0,0.0,4110.0,Cancelled
+TXN100882,21-02-2024,Amani Baral,doctordishani@chopra.org,Pune,Ka,Home,COD,1.0,30000.0,5.0,3023.0,Completed
+TXN100883,02-04-2025,Keya Jain,eshanikhurana@hotmail.com,Delhi,Mh,Home,UPI,1.0,30000.0,5.0,23468.0,Completed
+TXN100884,28-05-2024,Shaan Bhatt,,Pune,Dl,Apparel,CARD,1.0,30000.0,0.0,2775.0,Completed
+TXN100885,30-05-2024,Badal Mandal,dubeyzaina@deshmukh.com,Hyderabad,Mh,Apparel,UPI,3.0,30000.0,15.0,53025.0,Cancelled
+TXN100887,23-03-2025,Yasmin Bhargava,adira83@gmail.com,Pune,Dl,Electronics,NETBANKING,2.0,30000.0,10.0,1162.0,Completed
+TXN100888,28-02-2025,Onkar Gupta,ishaansaxena@hotmail.com,Mumbai,Ts,Home,,2.0,15234.0,12.0,43047.0,Cancelled
+TXN100889,30-12-2025,Keya Dixit,uppaladira@butala.biz,Mumbai,Ts,Home,NETBANKING,4.0,37046.0,,2718.0,Returned
+TXN100890,04-06-2024,Nirvaan Sabharwal,hridaanmaster@yahoo.com,Pune,Ts,Electronics,NETBANKING,3.0,26906.0,12.0,743.0,Cancelled
+TXN100891,26-03-2024,Mahika Chakraborty,ojasmaharaj@hotmail.com,Pune,Dl,Home,COD,4.0,30000.0,0.0,20934.0,Cancelled
+TXN100892,01-08-2025,Dharmajan Sridhar,shayak01@yahoo.com,Pune,Dl,Apparel,CARD,4.0,35731.0,15.0,80076.0,Returned
+TXN100894,07-10-2025,Veer Bhagat,sharmadhanush@hotmail.com,Bangalore,Dl,Apparel,CARD,4.0,30000.0,10.0,59411.0,Returned
+TXN100896,21-05-2024,Ira Sama,jatwal@dugal.com,Pune,Ts,Apparel,UPI,3.0,40464.0,5.0,75120.0,Cancelled
+TXN100897,24-01-2024,Purab Agarwal,csem@hotmail.com,Bangalore,Ka,Electronics,CARD,4.0,24686.0,5.0,1736.0,Completed
+TXN100899,12-06-2024,Aarush Buch,mishabhardwaj@gmail.com,Pune,Mh,Electronics,NETBANKING,1.0,30000.0,0.0,55168.0,Completed
+TXN100900,25-03-2025,Mannat Kapur,kismatchaudhry@gmail.com,Pune,Ka,Electronics,COD,4.0,30000.0,15.0,16760.0,Cancelled
+TXN100902,14-04-2025,Darshit Choudhry,ddara@gmail.com,Pune,Dl,Home,COD,4.0,30000.0,12.0,4754.0,Completed
+TXN100903,23-05-2024,Ivan Bala,dishanijain@hotmail.com,Pune,Dl,Home,COD,3.0,47413.0,20.0,2596.0,Returned
+TXN100904,20-11-2025,Renee Kalita,jhanvisharaf@gmail.com,Bangalore,Mh,Electronics,COD,4.0,17362.0,0.0,4877.0,Completed
+TXN100906,22-01-2025,Hunar Sane,horauthkarsh@hotmail.com,Pune,Ts,Apparel,CARD,4.0,30000.0,0.0,630.0,Completed
+TXN100907,12-11-2024,,tray@hotmail.com,Delhi,Mh,Electronics,COD,4.0,30602.0,12.0,69197.0,Cancelled
+TXN100909,19-09-2024,Lakshay Sangha,mammenamira@gmail.com,Bangalore,Mh,Electronics,NETBANKING,2.0,30000.0,20.0,36869.0,COMPLETED
+TXN100911,29-04-2024,Ryan Babu,sandalanika@yahoo.com,Pune,Ts,Electronics,NETBANKING,3.0,37811.0,20.0,1013.0,Completed
+TXN100912,26-08-2025,Hrishita Sharma,neelofar07@bhatia-sethi.com,MUMBAI,Mh,Home,NETBANKING,1.0,30000.0,12.0,2792.0,Cancelled
+TXN100913,22-10-2025,Hazel Chand,bkashyap@mallick-kumer.org,Pune,Dl,, COD ,4.0,7805.0,15.0,2714.0,Returned
+TXN100914,16-06-2024,Tushar Dar,diyabutala@batra.com,Bangalore,Dl,Electronics,NETBANKING,3.0,0.0,5.0,14749.0,Cancelled
+TXN100915,28-05-2025,Yuvraj  Bali,badaminehmat@kalla-toor.info,Mumbai,Mh,Home,CARD,1.0,44532.0,10.0,1672.0,Completed
+TXN100916,10-06-2024,Vardaniya Sarkar,aurorakismat@yahoo.com,Delhi,Ka,Apparel,COD,2.0,30000.0,10.0,1287.0,Cancelled
+TXN100917,28-12-2024,Yakshit Biswas,ykeer@gmail.com,Pune,Ka,Apparel,NETBANKING,1.0,30000.0,0.0,54080.0,Returned
+TXN100919,24-09-2025,Priyansh Bose,goyalnakul@sami.biz,Pune,Mh, Electronics ,CARD,3.0,30000.0,12.0,78217.0,Returned
+TXN100920,05-12-2025,Jayant Maharaj,nitara20@yahoo.com,Pune,Dl,Apparel,UPI,0.0,30000.0,10.0,3126.0,Cancelled
+TXN100921,23-04-2024,Sana Vyas,raunak64@dave.org,Pune,Dl,Apparel,CARD,2.0,30000.0,20.0,26713.0,Returned
+TXN100922,08-09-2024,Ahana  Sur,navyaramesh@gmail.com,Bangalore,Dl,Home,UPI,2.0,51100.0,12.0,3059.0,Completed
+TXN100923,07-07-2024,Vaibhav Bhalla,xvasa@gmail.com,Pune,Dl,Electronics,COD,3.0,40058.0,5.0,3465.0,Returned
+TXN100924,13/05/2025,Nirvi Chadha,banerjeeveer@hotmail.com,,Ts,Home,,1.0,29152.0,20.0,4513.0,Cancelled
+TXN100926,10-10-2024,Reyansh Chakrabarti,aaravbajwa@gmail.com,Bangalore,Mh,Home,upi,2.0,30000.0,15.0,69668.0,Returned
+TXN100927,11-08-2025,Ojas Chaudhary,sawhneydhanuk@yahoo.com,Mumbai,,Electronics,CARD,3.0,28493.0,10.0,4887.0,Returned
+TXN100928,31-10-2025,Kiaan Dasgupta,lalaivana@bakshi-chawla.com,Delhi,dl,Electronics,CARD,2.0,30000.0,5.0,13724.0,Completed
+TXN100930,28-01-2024,Alia Devi,randhawaarnav@iyengar.info,Mumbai,Mh,Apparel,UPI,4.0,57354.0,15.0,3760.0,
+TXN100931,22-07-2024,Charvi Bose,soodmamooty@yahoo.com, Hyderabad ,Mh,,CARD,1.0,38399.0,5.0,1085.0,Cancelled
+TXN100932,20-11-2024,Heer Dasgupta,sahniarhaan@kalita-sule.net,Pune,Ts,Home, NETBANKING ,3.0,33840.0,15.0,0.0,Returned
+TXN100934,08-10-2024,Saanvi Bhattacharyya,katavivaan@hotmail.com,Pune,Mh,Electronics,CARD,1.0,1107.0,20.0,1248.0,Completed
+TXN100935,03-03-2024,Shamik Ramachandran,badalzacharia@hotmail.com,Bangalore,Dl,Home,NETBANKING,2.0,27975.0,5.0,68473.0,Cancelled
+TXN100937,05-02-2024,Renee Samra,xdoctor@manda-sani.net,Mumbai,Mh,Apparel,CARD,2.0,7061.0,10.0,854.0,Completed
+TXN100938,25-04-2024,Lavanya Joshi,manikyasarin@yahoo.com,Mumbai,Ts,Apparel,CARD,1.0,53546.0,10.0,3946.0,Completed
+TXN100939,26-11-2024,Tejas Rege,drishyasidhu@yahoo.com,Delhi,Mh,Apparel,NETBANKING,1.0,13363.0,5.0,67967.0,Completed
+TXN100941,15-11-2025,Ishita Basak,AARNA05@KIBE.COM,Pune,Mh,Home,NETBANKING,3.0,43832.0,20.0,4985.0,Completed
+TXN100943,07-08-2024,Lakshit Raman,gandhiaarush@goswami-rajagopal.com,Mumbai,Mh,Home,COD,3.0,58992.0,10.0,4092.0,Completed
+TXN100944,15-11-2025,Madhav Gokhale,tatamehul@bahl.com,Pune,Mh,Home,NETBANKING,1.0,36106.0,0.0,30269.0,
+TXN100945,17-07-2025,Mehul Dani,kalabaiju@yahoo.com,Pune,Dl,Apparel,NETBANKING,1.0,5937.0,15.0,67465.0,Completed
+TXN100946,18-01-2024,SHAYAK SHARMA,aayushvarghese@gmail.com,Delhi,Ts,electronics,UPI,1.0,24267.0,12.0,1466.0,Completed
+TXN100947,12-04-2024,Renee Sule,darshitde@gmail.com,Hyderabad,Ts,Electronics,CARD,1.0,30000.0,5.0,500.0,Cancelled
+TXN100948,03-02-2025,Tiya Bahl,mannat44@hotmail.com,Mumbai,Ka,Home,CARD,3.0,523.0,10.0,73344.0,Completed
+TXN100949,01-03-2024,Suhana Sani,ggera@chatterjee.com,Mumbai,Mh,Electronics,NETBANKING,2.0,30000.0,15.0,78018.0,Cancelled
+TXN100950,13-03-2024,Hrishita Sani,vaibhav34@hotmail.com,Pune,Ka,Electronics,CARD,2.0,29557.0,12.0,36606.0,Completed
+TXN100952,15-12-2024,Madhav Apte,sshanker@gmail.com,Pune,Ka,Home,UPI,4.0,28412.0,12.0,64371.0,Completed
+TXN100953,31-03-2024,,senguptaparinaaz@yahoo.com,Delhi,,Electronics,NETBANKING,4.0,28134.0,,2395.0,Cancelled
+TXN100954,17-10-2025,Samaira Sood,kannannitya@gmail.com,Hyderabad,Dl,Home,UPI,1.0,30000.0,5.0,77279.0,Returned
+TXN100955,12-11-2025,Arnav Korpal,waglepriyansh@sen-chana.com,Hyderabad,Ka,Apparel,NETBANKING,1.0,-39930.0,20.0,84737.0,Completed
+TXN100956,01-09-2024,Shaan Shere,pranay32@singh.com,Delhi,Ka,Apparel,UPI,3.0,30000.0,15.0,75649.0,Returned
+ TXN100957 ,05-10-2025,Eshani Kaur,rhealad@sunder.com,Pune,Mh,Electronics,UPI,3.0,30000.0,15.0,3840.0,Cancelled
+TXN100958,30-11-2025,Nishith Manne,samihagrewal@barad.com,Pune,Dl,Apparel,UPI,3.0,30000.0,5.0,4675.0,Returned
+TXN100959,22-12-2024,Lavanya Kibe,pranaygade@ganesh-upadhyay.com,Mumbai, Mh , Home ,COD,1.0,35773.0,10.0,40586.0,Returned
+TXN100960,16-11-2024,,barmanhridaan@varughese-jani.com,Hyderabad,Ka,Electronics,COD,4.0,30000.0,15.0,47877.0,Cancelled
+TXN100961,17-01-2024, Prerak Kuruvilla ,andramanikya@yahoo.com,Delhi,Ts,Home,CARD,4.0,41032.0,5.0,841.0,Cancelled
+TXN100962,29-05-2024,Rohan Dara,lalpurab@hotmail.com,Mumbai,Mh,Apparel,UPI,3.0,40701.0,10.0,29968.0,Completed
+TXN100963,15-07-2025,Vivaan Issac,hridaanmander@ghosh.com,Pune,Ka,Electronics,CARD,2.0,57852.0,15.0,85420.0,Completed
+TXN100965,24-09-2024,Rania Sibal,vedikabutala@gmail.com,Hyderabad,Dl,Apparel,COD,3.0,59485.0,10.0,71327.0,Completed
+TXN100966,25-11-2024,Bhavin Loyal,abram14@gmail.com,Pune,Ts,Electronics,UPI,1.0,30000.0,20.0,41589.0,Cancelled
+TXN100967,19-12-2025,Hansh Chakrabarti,ritvik52@gmail.com,Pune,Ka,Home,,4.0,30000.0,15.0,77971.0,Completed
+TXN100968,23-01-2024,Eva Jhaveri,sahnidhanuk@yahoo.com,Pune,Dl,Apparel,CARD,1.0,30000.0,0.0,4767.0,Completed
+TXN100969,31-12-2025,Riaan Seth,nitya58@gmail.com,Hyderabad,Mh,Apparel,CARD,4.0,,10.0,4768.0,Completed
+TXN100970,06-07-2025,Stuvan Talwar,ayeshaatwal@dugar-rao.info,Hyderabad,Mh,Electronics,COD,,8343.0,20.0,4439.0,Completed
+TXN100971,18-07-2024,Pari Swaminathan,yagate@gmail.com,Hyderabad,Mh,ELECTRONICS,UPI,4.0,48253.0,10.0,871.0,Returned
+TXN100972,21-02-2025,Samar Sachar,jhanvimane@yahoo.com,Hyderabad,Dl,Electronics,UPI,3.0,23775.0,12.0,2164.0,Completed
+TXN100973,07-07-2024,Tarini Wagle,mishti27@kala-deshmukh.com,Pune,Mh,,NETBANKING,1.0,30000.0,0.0,79950.0,Cancelled
+TXN100974,07-04-2024,Madhav Tak,eshani83@lall.com,Delhi,Mh,Electronics,COD,4.0,20571.0,20.0,74341.0,Completed
+TXN100975,12-07-2024,Kiaan Sahota,hazel18@gmail.com,Delhi,Mh,Home,UPI,2.0,30000.0,20.0,23690.0,Completed
+TXN100977,16-07-2024,Taimur Dhillon,subramaniamsaksham@gmail.com,Pune,Ka,Apparel,NETBANKING,1.0,44324.0,10.0,32772.0,Completed
+TXN100978,17-05-2025,Amira Ray,mehul09@sathe-thaker.com,Pune,Mh,Apparel,,1.0,30000.0,20.0,4811.0,Completed
+TXN100979,16-10-2024,Nayantara Dey,lakshitbuch@tripathi.com,Pune,Dl,Apparel,NETBANKING,4.0,25211.0,15.0,3623.0,Cancelled
+TXN100980,28-07-2025,Abram Choudhury,stuvan95@gmail.com,Mumbai,Dl,Electronics,UPI,2.0,30000.0,20.0,75378.0,Cancelled
+TXN100982,28-11-2025,Urvi Bandi,dhanush67@hotmail.com,Pune,Ka,Electronics,CARD,3.0,5281.0,15.0,27597.0,Completed
+TXN100983,,Raunak Dey,rasha04@venkatesh.com,Pune,Mh,Electronics,COD,2.0,0.0,10.0,53185.0,Completed
+TXN100984,05-09-2025,Kabir Char,shettyanahita@gmail.com,Mumbai,Ts,Home,card,3.0,27317.0,15.0,3189.0,Completed
+TXN100986,15-05-2025,Alia Malhotra,zbhatia@arya.com,Pune,Dl,Apparel,COD,1.0,30000.0,20.0,34775.0,Returned
+TXN100987,25-07-2024,Uthkarsh Wable,lraval@hotmail.com,Mumbai,Mh,Electronics,UPI,4.0,31879.0,0.0,411.0,Completed
+TXN100988,26-03-2024,Taimur Chhabra,gopalivan@dhillon.com,Pune,Ka,Home,NETBANKING,2.0,29468.0,12.0,66510.0,Cancelled
+TXN100989, 14-02-2024 ,Dharmajan Sant,tellaraghav@hotmail.com,Pune,Dl,electronics,COD,4.0,13649.0,15.0,1354.0,Completed
+TXN100990,18-08-2024,Tiya Chaudhuri,kmahajan@randhawa.biz,Bangalore,Ka,Electronics,,1.0,55774.0,20.0,69778.0,Completed
+,26-10-2025,Anika Mander,kanav31@gmail.com,Delhi,Ka,Home,NETBANKING,4.0,49525.0,12.0,2148.0,RETURNED
+TXN100994,05-05-2025,Baiju Dara,nchhabra@hotmail.com,Delhi,Dl,Electronics,CARD,3.0,42252.0,15.0,1413.0,Completed
+TXN100995,18-03-2025,Jivika Chatterjee,shamik46@anne.net,Mumbai,Ka,Electronics,NETBANKING,2.0,30000.0,5.0,3549.0,Returned
+TXN100996,08-04-2025,Priyansh Dass,dugarsaira@gmail.com,Pune,Dl,Home,NETBANKING,2.0,47902.0,5.0,28937.0,Cancelled
+TXN100997,19-04-2025,Jiya Verma,umang02@sunder-balay.com,Mumbai,Dl,Home,CARD,4.0,30000.0,0.0,3805.0,Returned
+TXN100998,22-02-2024,Yashvi Virk,ganeshumang@saraf.org,Pune,Ka,Apparel,CARD,4.0,2062.0,15.0,1511.0,Completed
+TXN100999,18-10-2025,Madhup Chacko,raniabhattacharyya@yahoo.com,Pune,Mh,Apparel,COD,4.0,16602.0,15.0,41946.0,Completed
+TXN100249,11-12-2024,Urvi Raj,fhegde@yahoo.com,Pune,Ka,Electronics,CARD,2.0,30000.0,10.0,35813.0,Completed
+TXN100983,,Raunak Dey,rasha04@venkatesh.com,Pune,Mh,Electronics,COD,2.0,0.0,10.0,53185.0,Completed
+TXN100092,16-02-2024,Ahana  Upadhyay,haridarshit@khatri.com,Pune,Mh,Electronics,COD,,50789.0,10.0,38438.0,
+TXN100079,07-12-2024,Indrajit Dugal,ramakrishnanfaiyaz@arora.biz,Delhi,Mh,Electronics,CARD,1.0,14652.0,10.0,19840.0,Cancelled
+TXN100815,02-10-2024,Nakul Rattan,isani@hotmail.com,Pune,Dl,Electronics,COD,2.0,30000.0,12.0,2074.0,Returned
+TXN100911,29-04-2024,Ryan Babu,sandalanika@yahoo.com,Pune,Ts,Electronics,NETBANKING,3.0,37811.0,20.0,1013.0,Completed
+TXN100037,04-03-2024,Indrans Swamy,drama@chowdhury.com,Hyderabad,Ts,Electronics,NETBANKING,4.0,30000.0,10.0,51616.0,Returned
+TXN100353,05-09-2025,Tarini Raj,samiha22@hayer.net,Pune,Ts,Electronics,NETBANKING,3.0,30000.0,20.0,48618.0,Returned
