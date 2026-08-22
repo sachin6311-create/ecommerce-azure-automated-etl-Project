@@ -2,107 +2,215 @@
 
 ## Overview
 
-The raw e-commerce dataset was cleaned and prepared using Microsoft Excel before being used for SQL analysis, Python analysis, and Power BI reporting.
+This section documents the data cleaning and preparation process performed on the raw e-commerce transaction dataset using **Microsoft Excel and Power Query**.
 
-The objective was to improve data quality, consistency, and analytical readiness while preserving the original business information.
+The objective was to transform the raw dataset into a clean, consistent, and analysis-ready dataset for subsequent:
 
-## Data Cleaning Process
-
-The following data-quality issues were identified and handled:
-
-### 1. Missing Values
-
-Missing values were reviewed based on the meaning of each column.
-
-- Missing categorical values such as City, State, Name, Email, and Order Status were handled using `Unknown` where the original value could not be reliably recovered.
-- Missing numerical values were calculated or handled based on business rules where possible.
-- Missing Transaction IDs were reviewed because they are important identifiers.
-- Missing Transaction Dates that could not be reliably recovered were removed because dates are required for time-based analysis.
-
-### 2. Duplicate Transactions
-
-Duplicate Transaction IDs were checked and confirmed duplicate records were removed.
-
-### 3. Negative Values
-
-Invalid negative values were identified in numerical fields.
-
-- Negative Quantity values were corrected where they represented data-entry errors.
-- Negative UnitPrice values were corrected using their absolute values after validation.
-- Negative DiscountPercent values were corrected where they represented invalid discount values.
-
-### 4. Discount Validation
-
-Discount percentages were checked to ensure they were within the valid business range.
-
-Expected range:
-
-`0% to 100%`
-
-### 5. Transaction Amount Validation
-
-Transaction amounts were validated against the available Quantity, UnitPrice, and Discount information.
-
-A calculated transaction amount was compared with the original TransactionAmount to identify mismatches.
-
-Original values were not changed simply to force a match.
-
-### 6. Text Standardization
-
-Text fields were standardized to remove:
-
-- Leading and trailing spaces
-- Inconsistent capitalization
-- Inconsistent category names
-- Duplicate text representations
-
-Columns reviewed included:
-
-- Customer Name
-- City
-- State
-- Product Category
-- Payment Method
-- Order Status
-- Email
-
-### 7. Date Validation
-
-TransactionDate was checked for:
-
-- Missing dates
-- Invalid dates
-- Inconsistent date formats
-- Unreasonable dates
-
-Valid dates were standardized for analysis.
-
-### 8. Data Type Validation
-
-Columns were assigned appropriate data types.
-
-Examples:
-
-- TransactionID → Text
-- TransactionDate → Date
-- Quantity → Whole Number
-- UnitPrice → Decimal Number
-- DiscountPercent → Decimal Number
-- TransactionAmount → Decimal Number
-- Customer/City/State/Category → Text
-
-## Final Output
-
-The cleaned dataset is stored as:
-
-`Ecommerce_Cleaned.xlsx`
-
-The cleaned data is subsequently used for:
-
-- SQL business analysis
-- Python exploratory data analysis
+- SQL analysis
+- Python analysis
 - Power BI dashboard development
 
-## Data Quality Principle
+The original raw dataset was preserved separately so that the cleaning process could be reproduced and reviewed.
 
-The cleaning process focused on correcting confirmed data-quality issues without inventing information or unnecessarily changing valid source data.
+---
+
+## Tools Used
+
+- Microsoft Excel
+- Power Query
+- Excel Filters
+- Excel Go To Special
+- Excel formulas
+- Excel PivotTable
+- Power Query Transform and Format functions
+
+---
+
+## Dataset
+
+### Raw Dataset
+
+The project started with a raw e-commerce transaction dataset containing customer, transaction, product, geographic, payment, quantity, pricing, discount, and order-status information.
+
+### Main Business Columns
+
+The cleaned dataset contains the following business fields:
+
+- `TransactionID`
+- `TransactionDate`
+- `CustomerName`
+- `CustomerEmail`
+- `City`
+- `State`
+- `ProductCategory`
+- `PaymentMode`
+- `Quantity`
+- `UnitPrice`
+- `DiscountPercent`
+- `TransactionAmount`
+- `OrderStatus`
+
+The final cleaned dataset does not include temporary analysis/helper columns.
+
+---
+
+# Data Cleaning Process
+
+## 1. Initial Data Inspection
+
+The raw dataset was first inspected to identify:
+
+- Missing values
+- Blank records
+- Duplicate transaction IDs
+- Incorrect data types
+- Negative numerical values
+- Invalid dates
+- Inconsistent text values
+- Formatting inconsistencies
+- Numerical errors
+
+Excel filters and Power Query profiling were used to identify data-quality problems.
+
+---
+
+# 2. Data Type Correction
+
+Data types were reviewed and corrected according to the meaning of each column.
+
+### Text Columns
+
+The following fields were treated as text:
+
+- `TransactionID`
+- `CustomerName`
+- `CustomerEmail`
+- `City`
+- `State`
+- `ProductCategory`
+- `PaymentMode`
+- `OrderStatus`
+
+### Numerical Columns
+
+The following fields were treated as numerical:
+
+- `Quantity`
+- `UnitPrice`
+- `DiscountPercent`
+- `TransactionAmount`
+
+### Date Column
+
+`TransactionDate` was converted to a proper Date data type after resolving invalid and mixed-format date values.
+
+Correct data types were important for subsequent SQL, Python, and Power BI analysis.
+
+---
+
+# 3. Missing Value Handling
+
+Missing values were not handled using one single rule.
+
+Each column was evaluated according to its business meaning.
+
+## TransactionID
+
+`TransactionID` is a critical identifier.
+
+Missing transaction IDs were investigated first. Records where the transaction ID could not be reliably recovered were removed rather than assigning artificial IDs.
+
+The following values were not used as replacement IDs:
+
+- `0`
+- `Unknown`
+- Random numbers
+- Random text
+
+This prevented duplicate or misleading transaction identifiers.
+
+---
+
+## TransactionDate
+
+Missing and invalid transaction dates were investigated.
+
+Dates that could be reliably corrected were standardized.
+
+Dates that could not be reliably recovered were treated as missing and excluded because transaction dates are important for time-based sales analysis.
+
+The following were not used as replacement dates:
+
+- Today's date
+- Random dates
+- Average dates
+
+---
+
+## City and State
+
+Missing `City` and `State` values were checked for possible recovery using available customer information.
+
+Duplicate customer records were checked using:
+
+- `CustomerEmail`
+- `CustomerName`
+
+No reliable duplicate customer information was available for recovering the missing geographic values.
+
+Therefore, unrecoverable values were replaced with:
+
+`Unknown`
+
+This avoided incorrectly assigning the most common city or state to customers.
+
+---
+
+## Quantity
+
+Missing `Quantity` values were investigated to determine whether they could be reliably calculated from other transaction fields.
+
+The relationship between:
+
+`TransactionAmount`
+
+`UnitPrice`
+
+and
+
+`DiscountPercent`
+
+was tested.
+
+The calculated values did not consistently match the source transaction amounts.
+
+Therefore, Quantity was not blindly calculated from TransactionAmount.
+
+For the remaining missing Quantity values, median-based imputation was used where appropriate.
+
+The calculated overall median Quantity was `2.5`.
+
+Because Quantity represents whole units, the imputed value was rounded to:
+
+`3`
+
+Only missing Quantity values were replaced; existing valid Quantity values were preserved.
+
+---
+
+## UnitPrice
+
+Missing UnitPrice values were handled using a category-based approach.
+
+Because different product categories can have different price distributions, category-wise median imputation was preferred over using one overall median.
+
+The process was:
+
+```text
+Missing UnitPrice
+        ↓
+Identify ProductCategory
+        ↓
+Calculate category median UnitPrice
+        ↓
+Use corresponding category median
