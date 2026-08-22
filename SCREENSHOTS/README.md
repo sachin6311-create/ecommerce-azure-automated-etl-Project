@@ -1,77 +1,104 @@
-
 # Power BI Dashboard Screenshots
 
 This folder contains screenshots of the completed E-commerce Power BI dashboard.
 
-The screenshots are provided so that users and recruiters can review the dashboard directly from GitHub without opening the Power BI `.pbix` file.
+The screenshots provide a visual overview of the dashboard and allow users and recruiters to review the project directly from GitHub without opening the `.pbix` file.
 
-## Dashboard Pages
+---
 
-### 01 - Executive Overview
+# Dashboard Preview
 
-High-level business performance including:
+## 1. Executive Overview
 
-- Total Revenue
-- Total Transactions
-- Total Quantity
-- Average Transaction Value
-- Completed Orders
-- Cancellation Rate
-- Revenue trends
-- Order status
-- Payment performance
-- City performance
-- Top customers
+The Executive Overview provides a high-level summary of the e-commerce business, including key KPIs, revenue performance, order status, payment performance, city performance, and top customers.
 
-### 02 - Product & Customer Analysis
+![Executive Overview](./Executive%20Overview.png)
 
-Includes:
+---
 
-- Category revenue
-- Category revenue share
-- Customer × category revenue
-- State and city performance
-- Top categories
-- Customer revenue mix
+## 2. Product and Customer Analysis
 
-### 03 - Sales Performance
+This page analyzes product-category and customer performance, including revenue contribution, customer-category relationships, geographic performance, and category-level analysis.
 
-Includes:
+![Product and Customer Analysis](./Product%20and%20Customer%20Analysis.png)
 
+---
+
+## 3. Sales Performance
+
+The Sales Performance page provides detailed analysis of revenue, transaction value, product categories, customers, and other business dimensions.
+
+![Sales Performance](./Sales%20Performance.png)
+
+---
+
+## 4. City Performance Analysis
+
+This page provides geographic analysis of city-level revenue, transactions, average transaction value, top customers, and product-category performance.
+
+![City Performance Analysis](./City%20Performance%20Analysis.png)
+
+---
+
+## 5. City Details Drill Through
+
+This drill-through page provides detailed analysis for a selected city, including KPIs, category performance, payment methods, order status, customers, and transaction-level details.
+
+![City Details Drill Through](./City%20Details%20Drill%20Through.png)
+
+---
+
+## 6. Customer Details Drill
+
+This drill-through page provides detailed analysis of an individual customer, including revenue, quantity, transactions, product categories, payment methods, order status, and transaction details.
+
+![Customer Details Drill](./Customer%20Details%20Drill.png)
+
+---
+
+# Dashboard Features
+
+The Power BI dashboard includes:
+
+- KPI cards
 - Revenue analysis
-- Top-N customer analysis
-- Transaction value trends
-- Category performance
-- Dynamic analysis by business dimension
+- Transaction analysis
+- Product-category analysis
+- Customer analysis
+- City and state analysis
+- Payment-mode analysis
+- Order-status analysis
+- Top-N analysis
+- Interactive slicers
+- Dynamic metric selection
+- Drill-through pages
+- Custom tooltips
+- Transaction-level details
+- Interactive dashboard navigation
 
-### 04 - City Performance Analysis
+---
 
-Includes:
+# Dashboard Technology
 
-- City revenue
-- City revenue share
-- Transactions
-- Average transaction value
-- Top customers
-- Category revenue
-- Monthly transaction value trends
+**Microsoft Power BI**
 
-### 05 - City Performance Details
+The dashboard was developed using the cleaned e-commerce dataset prepared through Excel and Power Query.
 
-Drill-through analysis for an individual city, including transaction-level details.
+---
 
-### 06 - Customer Details
+# Project Workflow
 
-Drill-through analysis for an individual customer, including customer KPIs and transaction details.
-
-### 07 - Revenue Tooltip
-
-Custom tooltip page providing contextual revenue and performance information.
-
-## Tool
-
-Microsoft Power BI
-
-## Source
-
-Cleaned e-commerce dataset prepared using Excel and Power Query.
+```text
+Raw E-commerce Dataset
+        ↓
+Excel / Power Query Cleaning
+        ↓
+Cleaned Dataset
+        ↓
+SQL Analysis
+        ↓
+Python Analysis
+        ↓
+Power BI Dashboard
+        ↓
+Business Insights
